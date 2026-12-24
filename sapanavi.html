@@ -103,7 +103,7 @@
     </tr>
     <tr>
       <td class="wrap">一覧の見せ方と、設定で選んだもの</td>
-      <td class="wrap">「くわしく」「SA・PAだけ」「SA・PA・IC・JCT」のどれを選んだか、設定の画面で選んだもの(走る速さの目安・GS と EV 充電のどちらを出すか・高速料金の車の種類・ETC のあり なし・一般道の道順のオン オフ)、地図の向き</td>
+      <td class="wrap">「くわしく」「SA・PAだけ」「SA・PA・IC・JCT」のどれを選んだか、設定の画面で選んだもの(走る速さの目安・GS と EV 充電のどちらを出すか・高速料金の車の種類・ETC のあり なし・一般道の道順のオン オフ・一般道を走っているときの画面・地図の種類)、地図の向き、新しい地図をこの端末で開けなかったときはその印(次から前の地図で開くため)</td>
       <td class="wrap">利用者が切り替えたとき</td>
       <td class="wrap">端末内のみ</td>
     </tr>
@@ -171,7 +171,7 @@
   <p><strong>ナビ中にアプリを閉じたとき:</strong> ホームに戻る・ほかのアプリに切り替える・画面を消す・最近使ったアプリの一覧から消す、のいずれをしても、ナビを終えるまでは案内(通知の距離の表示と音声案内)を続けるために現在地を使います。このあいだは通知が出ていて、通知の「ナビを終了」からいつでも止められます(通知を許可していない場合は通知が見えないので、アプリを開いて「終了」を押してください)。アプリを閉じたままルートの終わりに着いたときや、2時間進まなかったときは、自動で止まります。<strong>ナビをしていないときに、アプリを閉じたまま現在地を使うことはありません。</strong></p>
   <p><strong>現在地の周辺が第三者に伝わるのは、次の場面だけです。</strong></p>
   <ul>
-    <li><strong>ナビ中に地図が現在地の周りを表示するとき:</strong> その辺りの地図の画像(タイル)を国土地理院の地図配信サーバーから取り寄せるため、どの辺りの地図を表示しているか(区画の番号)が国土地理院に伝わります。緯度・経度そのものは送られません。</li>
+    <li><strong>ナビ中に地図が現在地の周りを表示するとき:</strong> その辺りの地図のデータ(道・建物・地名の形、または画像)を国土地理院の地図配信サーバーから取り寄せるため、どの辺りの地図を表示しているか(区画の番号や、地図のファイルのどの部分か)が国土地理院に伝わります。緯度・経度そのものは送られません。</li>
     <li><strong>乗る IC までの道順を調べるとき:</strong> 現在地を約10m に丸めた緯度・経度と行き先が、当方の中継サーバーを通して、OpenStreetMap の道順サーバー(ドイツの非営利団体 FOSSGIS e.V. が運営する routing.openstreetmap.de)に伝わります。道順サーバーへは当方の中継サーバーから問い合わせるため、利用者の IP アドレスは道順サーバーに伝わりません。アプリの「設定」の「一般道の道順」をオフにすると送られず、乗る IC まで・目的地まではまっすぐの距離だけを表示します。</li>
     <li><strong>住所・場所を目的地にしたとき:</strong> 降りる IC から目的地までの道順を調べるため、目的地の位置と降りる IC の位置が、同じように道順サーバーに伝わります。目的地をさがすときに入力した言葉は、当方の中継サーバーを通して Yahoo! JAPAN の地図のサービス(答えが得られないときは国土地理院の住所検索)に伝わります(当方には保存しません)。</li>
     <li><strong>目的地をさがすとき:</strong> 候補を近い順に並べるため、約1km に丸めた位置(降りる IC を選んでいないときは、分かっていれば現在地)が、当方の中継サーバーを通して Yahoo! JAPAN の地図のサービス(LINEヤフー株式会社)に伝わります。Yahoo! JAPAN へは当方の中継サーバーから問い合わせるため、利用者の IP アドレスは伝わりません。</li>
@@ -227,7 +227,7 @@
 
 <h3>本アプリ自身が使用するその他の権限</h3>
 <ul>
-  <li><code>INTERNET</code>(インターネット通信) — 地図の画像を取得し、広告を読み込み、意見箱の内容を送り、「エリアの紹介」の記事を読み込み、乗る IC までの道順を調べるために使用します。<strong>本アプリ自身の通信で現在地を送るのは、一般道の道順を調べるとき(約10m に丸めます)と、出発した所の住所を調べるとき(約100m に丸めます)と、目的地をさがすとき(約1km に丸めます)だけです</strong>(一般道の道順と出発した所の住所は、設定でオフにできます)。目的地の検索では、入力した言葉も送ります。</li>
+  <li><code>INTERNET</code>(インターネット通信) — 地図のデータを取得し、広告を読み込み、意見箱の内容を送り、「エリアの紹介」の記事を読み込み、乗る IC までの道順を調べるために使用します。<strong>本アプリ自身の通信で現在地を送るのは、一般道の道順を調べるとき(約10m に丸めます)と、出発した所の住所を調べるとき(約100m に丸めます)と、目的地をさがすとき(約1km に丸めます)だけです</strong>(一般道の道順と出発した所の住所は、設定でオフにできます)。目的地の検索では、入力した言葉も送ります。</li>
   <li><code>com.android.vending.BILLING</code>(アプリ内の購入) — 「広告を消す」(100円・買い切り)を Google Play で購入できるようにするために使用します(Google Play の課金の部品が追加します)。利用者に許可を求める画面は出ません。</li>
   <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_LOCATION</code>(フォアグラウンドサービス) — ナビ中にアプリを閉じても案内を続けるために使用します。動くのはナビ中だけです。</li>
   <li><code>POST_NOTIFICATIONS</code>(通知) — ナビ中に、次の SA・PA までの距離と「ナビを終了」のボタンを通知に出すために使用します。「ナビ開始」などを押したときに許可を求めます。許可しなくてもナビは動きますが、通知は見えません。</li>
@@ -257,9 +257,9 @@
   </thead>
   <tbody>
     <tr>
-      <td class="wrap">国土地理院の地図配信サーバー<br>(<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a> / cyberjapandata.gsi.go.jp)</td>
-      <td class="wrap">地図の背景画像(タイル)を取得するため</td>
-      <td class="wrap"><strong>いま画面に映している地図の範囲</strong>(区画の番号)。地図を表示・移動するという性質上、この情報は必然的に国土地理院へ伝わります。<strong>現在地の緯度・経度そのものが送られることはなく</strong>、個人情報も送信されません。</td>
+      <td class="wrap">国土地理院の地図配信サーバー<br>(<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>・<a href="https://github.com/gsi-cyberjapan/optimal_bvmap" target="_blank" rel="noopener">最適化ベクトルタイル</a> / cyberjapandata.gsi.go.jp)</td>
+      <td class="wrap">地図のデータ(道・建物・地名の形、または背景の画像)を取得するため</td>
+      <td class="wrap"><strong>いま画面に映している地図の範囲</strong>(区画の番号や、地図のファイルのどの部分か)。地図を表示・移動するという性質上、この情報は必然的に国土地理院へ伝わります。<strong>現在地の緯度・経度そのものが送られることはなく</strong>、個人情報も送信されません。</td>
     </tr>
     <tr>
       <td class="wrap">当方の意見箱のサーバー<br>(sapanavi-worker.primarydice.workers.dev。Cloudflare のサービスを利用)</td>
@@ -379,9 +379,9 @@
   </thead>
   <tbody>
     <tr>
-      <td class="wrap">国土地理院(地理院タイル)</td>
-      <td class="wrap">地図の背景画像(タイル)の配信</td>
-      <td class="wrap">表示中の地図の区画番号が送信されます。現在地の緯度・経度そのものは送信されません。取り扱いについては<a href="https://www.gsi.go.jp/GSI/puraibasi-porisi.htm" target="_blank" rel="noopener">国土地理院のプライバシーポリシー</a>をご参照ください。</td>
+      <td class="wrap">国土地理院(地理院タイル・最適化ベクトルタイル)</td>
+      <td class="wrap">地図のデータ(道・建物・地名の形、または背景の画像)の配信</td>
+      <td class="wrap">表示中の地図の範囲(区画の番号や、地図のファイルのどの部分か)が送信されます。現在地の緯度・経度そのものは送信されません。取り扱いについては<a href="https://www.gsi.go.jp/GSI/puraibasi-porisi.htm" target="_blank" rel="noopener">国土地理院のプライバシーポリシー</a>をご参照ください。</td>
     </tr>
     <tr>
       <td class="wrap">Cloudflare(Cloudflare Workers・Cloudflare D1)</td>
@@ -407,6 +407,11 @@
       <td class="wrap">Leaflet(地図表示ライブラリ)</td>
       <td class="wrap">地図・ルート・SA・PA の印を画面に描くため</td>
       <td class="wrap"><strong>データの送信はありません。</strong>アプリ内部に同梱しており、外部への通信機能を持ちません。</td>
+    </tr>
+    <tr>
+      <td class="wrap">MapLibre GL JS・PMTiles(地図表示ライブラリ)</td>
+      <td class="wrap">「新しい地図」(回しても地名がまっすぐ読める地図)を画面に描くため</td>
+      <td class="wrap"><strong>利用者の情報の送信はありません。</strong>アプリ内部に同梱しています。上の国土地理院の地図のデータを取りに行くほかに、通信はしません。</td>
     </tr>
     <tr>
       <td class="wrap">OpenStreetMap・国土数値情報(道路と施設のデータ)</td>
@@ -477,7 +482,7 @@
   <li><strong>広告の取得(Google):</strong> 前記「6. 広告の表示と、第三者への情報の提供」に記載した情報が、Google の海外サーバーへ送信され、同社により国外で処理される場合があります。取り扱いは<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>によります。</li>
   <li><strong>利用者がリンクを押して外部サイトを開いた場合:</strong> その先の通信は当方の管理外であり、各サイトのポリシーによります。</li>
 </ul>
-<p>地図の画像は国土地理院(日本国内)から取得します。</p>
+<p>地図のデータは国土地理院(日本国内)から取得します。</p>
 
 <h2>14. 本ポリシーの変更</h2>
 <p>法令の改正や本アプリの機能追加に伴い、本ポリシーを変更する場合があります。変更した場合は、本ページに変更後の内容を掲載し、ページ上部の「最終更新日」を更新します。変更後も本アプリをご利用いただいた場合、変更後の本ポリシーに同意いただいたものとみなします。</p>
@@ -501,20 +506,20 @@
   <li><strong>Address of your starting point.</strong> When a route created from "Current location" is saved to your frequently used routes, and when you use "Swap" to make your current location the destination, the app looks up the address of that place (down to the town name) by sending your <strong>current location rounded to about 100 m</strong> through the developer's relay server to GSI's <strong>reverse geocoder</strong>. The relay server does not store it, and your IP address is not passed to GSI. The address and the rounded position are kept <strong>on your device only</strong>, as part of the saved route. When you tap the map, or set the center of the map as your destination, the position of <strong>that place, rounded to about 100 m</strong>, is sent the same way, to use its address as the name of the destination. If you turn off ordinary-road routes in Settings, nothing is sent and the route is saved with a nearby interchange name instead. When you save a place with "Saved places", its position rounded to about 100 m is sent the same way, to suggest a name (your current location or a point you pick on the map) or to find its prefecture so that saved places can be listed by prefecture (an interchange, SA/PA or destination); this is also done when you list saved places by prefecture and the prefecture of a place is not known yet. The relay server does not store it.</li>
   <li><strong>Saved places (for those who bought the 100-yen one-time purchase).</strong> Places you save (the name and memo you give, up to 100 characters, and the position, or the name and position of an interchange or SA/PA, and the name of its prefecture for listing by prefecture) are stored <strong>on your device only</strong> and are never sent to the developer's server. When you use a saved place as a destination, its position is used to look up the route like any other destination (see above). Places found with Yahoo! JAPAN search cannot be saved, because its terms do not allow keeping search results; a point you pick on the map can be saved.</li>
   <li><strong>Location is otherwise kept on your device.</strong> The app asks for location permission <strong>only when you tap "Start navigation" or "Current location"</strong> (including a saved route that starts from your current location), and uses it to compute where you are on the route, distances to the next SA/PA, fuel station and exit, re-routing, the timing of voice guidance, and the lookups described above. Apart from these lookups, location is <strong>never sent or included in feedback</strong>, and your location during navigation is <strong>never stored</strong> (only the starting point of a saved route, rounded to about 100 m, is kept on your device). Map tiles are fetched from the Geospatial Information Authority of Japan (GSI), which necessarily reveals <strong>which map area is on screen</strong> (as tile numbers); your actual coordinates are not sent. During navigation only, guidance keeps running after you close the app, using an Android foreground service with a notification that lets you stop it at any time; it stops by itself when you reach the end of the route. The app does not request the "Allow all the time" background location permission and never uses location with the app closed when navigation is not running. <strong>Declining is fine</strong>: routes, SA/PA lists, search and the map all keep working; only navigation is unavailable.</li>
-  <li><strong>What is stored on your device.</strong> Your frequently used routes (interchange and destination names and positions, the address and rounded position of the starting point for routes from your current location or an address, use count, last use, a "pin" flag; up to 30), your saved places (up to 50), the list view and settings you chose (such as the vehicle type and ETC used for toll estimates), voice-guidance settings and the SA/PAs you asked to be announced, the route of a navigation in progress (deleted when navigation ends), an unsent feedback draft, and whether you bought ad removal. Android Auto Backup and device-to-device transfer are <strong>both disabled</strong>, so none of this is copied to Google Drive or another device.</li>
+  <li><strong>What is stored on your device.</strong> Your frequently used routes (interchange and destination names and positions, the address and rounded position of the starting point for routes from your current location or an address, use count, last use, a "pin" flag; up to 30), your saved places (up to 50), the list view and settings you chose (such as the vehicle type and ETC used for toll estimates, and the kind of map), a flag if the new map could not be shown on your device, voice-guidance settings and the SA/PAs you asked to be announced, the route of a navigation in progress (deleted when navigation ends), an unsent feedback draft, and whether you bought ad removal. Android Auto Backup and device-to-device transfer are <strong>both disabled</strong>, so none of this is copied to Google Drive or another device.</li>
   <li><strong>Feedback box.</strong> When you tap "Send", the app sends the category, the facility name (if entered), your text, the names of the start and end interchanges of the route you were viewing, and the app and Android versions to the developer's server (Cloudflare Workers / D1). <strong>No name, email address or location is sent.</strong> To prevent spam, your IP address is used to count submissions, but <strong>it is not stored</strong>; only an irreversible code derived from it with a salt that changes every day is kept. Feedback is used only to fix and improve the app, is not shared or sold, and is deleted once no longer needed. Cloudflare may process it outside Japan (e.g. in the Asia-Pacific region) and may keep short-term connection logs. Please do not include personal information in your text.</li>
   <li><strong>Area articles.</strong> Articles introducing SA/PAs ("エリアの紹介") are downloaded from the developer's article server (sapanavi-area.primarydice.workers.dev, Cloudflare): the list when you open the app, and the text and photos when you open an article. <strong>No location, route or personal information is sent</strong>, and the developer does not record who read which article. When offline, only the articles bundled in the app are shown.</li>
   <li><strong>Voice guidance.</strong> Announcements such as "2 km ahead, Ebina service area" are read aloud by the Android text-to-speech engine installed on your device. Only fixed sentences built by the app (facility, junction and interchange names) are passed to it.</li>
   <li><strong>The app shows ads.</strong> Banner ads supplied by <strong>Google AdMob</strong> appear at the bottom of the screen. To serve them, Google receives your <strong>advertising ID</strong>, IP address (and the approximate region inferred from it), general device information, and records of ad impressions and clicks. <strong>The developer never receives this, and the location obtained by the app is never passed to advertising.</strong> You can delete or reset your advertising ID under Settings → Security &amp; privacy → More privacy settings → Ads. <strong>The app is distributed in Japan only</strong>, so no EU/UK/Swiss consent flow is bundled.</li>
   <li><strong>Remove ads and saved places (100 yen, one-time purchase).</strong> You can buy it from the app's Settings; it removes ads and lets you use "Saved places". Payment is handled by <strong>Google Play</strong>; card numbers and other payment details never reach the app or the developer. The app only learns from Google Play whether you have bought it and remembers that <strong>on your device</strong> (nothing is sent to the developer's server). On another device or after reinstalling, the purchase is restored for the same Google account.</li>
   <li><strong>Permissions.</strong> The app uses <code>ACCESS_COARSE_LOCATION</code> and <code>ACCESS_FINE_LOCATION</code> (only on the actions above), <code>INTERNET</code>, and <code>com.android.vending.BILLING</code> (Google Play in-app purchase of ad removal). The Google Mobile Ads SDK additionally declares <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code>; none of these prompt the user, and the developer obtains no information through them.</li>
-  <li><strong>Third-party components.</strong> GSI map tiles, Cloudflare (feedback, area articles, and relaying the route, address and place lookups), the FOSSGIS e.V. OpenStreetMap routing server (routing.openstreetmap.de, OSRM; ordinary-road routes only), the Yahoo! JAPAN map service (YOLP geocoder and local search, LY Corporation; destination search via the relay server), GSI address search and reverse geocoder (via the relay server), Google Play Billing (<code>capacitor-plugin-cdv-purchase</code>; ad removal purchase), Leaflet (bundled, no network of its own), OpenStreetMap and National Land Numerical Information data (bundled, not queried at runtime), the Capacitor framework (<code>@capacitor/core</code>, <code>@capacitor/app</code>, <code>@capacitor/browser</code>, <code>@capacitor/geolocation</code>, <code>@capacitor-community/admob</code>, <code>@capacitor-community/keep-awake</code>, <code>@capacitor-community/text-to-speech</code>), the Android text-to-speech engine, and Google AdMob. No analytics, crash-reporting or tracking SDKs are bundled.</li>
+  <li><strong>Third-party components.</strong> GSI map tiles and vector tiles (only the area of the map shown on screen is requested), Cloudflare (feedback, area articles, and relaying the route, address and place lookups), the FOSSGIS e.V. OpenStreetMap routing server (routing.openstreetmap.de, OSRM; ordinary-road routes only), the Yahoo! JAPAN map service (YOLP geocoder and local search, LY Corporation; destination search via the relay server), GSI address search and reverse geocoder (via the relay server), Google Play Billing (<code>capacitor-plugin-cdv-purchase</code>; ad removal purchase), Leaflet (bundled, no network of its own), MapLibre GL JS and PMTiles (bundled; they fetch only the GSI map data above), OpenStreetMap and National Land Numerical Information data (bundled, not queried at runtime), the Capacitor framework (<code>@capacitor/core</code>, <code>@capacitor/app</code>, <code>@capacitor/browser</code>, <code>@capacitor/geolocation</code>, <code>@capacitor-community/admob</code>, <code>@capacitor-community/keep-awake</code>, <code>@capacitor-community/text-to-speech</code>), the Android text-to-speech engine, and Google AdMob. No analytics, crash-reporting or tracking SDKs are bundled.</li>
   <li><strong>About the information shown.</strong> Shop names and opening hours reflect the official websites at the time the developer checked them and may change. Distances and routes are approximate; always follow actual road conditions and signs, and do not operate the app while driving. Live traffic information is not included; the app only opens the road operators' official pages.</li>
   <li><strong>Deletion.</strong> Your location during navigation is never stored. Saved routes (including their starting point) and announced SA/PAs can be removed in the app, or all local data can be cleared via Settings → Apps → SA・PAナビ → Storage → Clear data, or by uninstalling. To have submitted feedback deleted, contact us with the approximate date and content.</li>
   <li><strong>Children.</strong> The app is not directed to children under 13 and is listed on Google Play with a 13+ target audience.</li>
   <li><strong>Contact:</strong> <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
 </ul>
-<p>Effective date: October 24, 2026. Last updated: December 9, 2026.</p>
+<p>Effective date: October 24, 2026. Last updated: December 24, 2026.</p>
 </div>
 
 </body>
