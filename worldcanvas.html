@@ -63,7 +63,7 @@
   <ul>
     <li>アカウント登録は不要です。氏名・メールアドレス・電話番号・GPS の位置情報は<strong>取得しません</strong>。</li>
     <li>みんなで1枚の絵を描くため、<strong>塗ったマスの場所・色・日時・国や地域を当方のサーバーに保存し、ほかの利用者に公開します</strong>。だれが塗ったかは公開しません。</li>
-    <li>利用者は、アプリが端末の中で作る<strong>名前のない番号</strong>で見分けます。サーバーには、元に戻せない形に変えたものだけを保存します。</li>
+    <li>利用者は、<strong>名前のない番号</strong>で見分けます。端末ごと・アプリごとに Android が割り当てる番号を、元に戻せない形に変えて使います。元の番号は、当方には送られません。</li>
     <li>IP アドレスは、そのままの形では保存しません。</li>
     <li>広告を表示します。広告のために <strong>Google が広告 ID などを取得します</strong>。</li>
     <li>アクセス解析や、当方による行動追跡(トラッキング)は行いません。</li>
@@ -76,7 +76,7 @@
 <table>
   <thead><tr><th class="wrap">情報の種類</th><th class="wrap">具体的な内容</th><th class="wrap">取得のタイミング</th><th class="wrap">ほかの利用者への公開</th></tr></thead>
   <tbody>
-    <tr><td class="wrap">名前のない番号</td><td class="wrap">本アプリが端末の中で無作為に作った番号を、サーバーで元に戻せない形(ハッシュ値)に変えたもの。端末の番号や広告 ID とは関係がありません</td><td class="wrap">アプリを使うとき</td><td class="wrap"><strong>公開しません</strong></td></tr>
+    <tr><td class="wrap">名前のない番号</td><td class="wrap">Android が端末・アプリ・使う人の組ごとに割り当てる番号(Android ID)を、端末の中で元に戻せない形(ハッシュ値)に変え、サーバーでもう一度変えたもの。Android ID が使えないときは、アプリが無作為に作った番号を使います。アプリを入れ直しても同じ番号になります。<strong>広告 ID と結びつけることはありません</strong></td><td class="wrap">アプリを使うとき</td><td class="wrap"><strong>公開しません</strong></td></tr>
     <tr><td class="wrap">塗ったマス</td><td class="wrap">場所、色、塗った日時、国・地域、上書きを許すかどうか。上書きされたマスの記録も残ります</td><td class="wrap">マスを塗ったとき</td><td class="wrap">場所・色・日時・国・地域・上書きできるかを<strong>公開します</strong>。完成した作品は、描かれた順の再生にも使います</td></tr>
     <tr><td class="wrap">国・地域</td><td class="wrap">IP アドレスから推定した国・地域の名前だけ(市区町村は扱いません)</td><td class="wrap">マスを塗ったとき</td><td class="wrap">マスごとの国・地域と、国・地域ごとのマスの数を<strong>公開します</strong></td></tr>
     <tr><td class="wrap">参加の記録</td><td class="wrap">最後に塗った日、塗ったマスの合計、ログインした日数、報酬でもらったマスの数、動画の広告でマスをもらった日、参加を止めているかどうか</td><td class="wrap">ログイン・マスを塗る・動画を見るとき</td><td class="wrap"><strong>公開しません</strong></td></tr>
@@ -92,7 +92,7 @@
 
 <h3>1-2. 端末の中だけに保存する情報</h3>
 <ul>
-  <li>名前のない番号の元の値(サーバーと通信するときに送りますが、サーバーには元の値を保存しません)</li>
+  <li>名前のない番号(端末の中で元に戻せない形に変えたもの。サーバーと通信するときに送り、サーバーではさらに変えたものだけを保存します)</li>
   <li>最後に選んだ色、上書きを許すかどうかの選択</li>
   <li>決まりに同意したこと、お知らせのオン・オフ</li>
 </ul>
@@ -110,8 +110,9 @@
   <li>みんなで描いている絵と、完成した作品を表示するため</li>
   <li>1日に塗れる数を守り、ログイン報酬と動画の広告によるマスを正しく渡すため</li>
   <li>自分が塗ったマスや、塗った人の国・地域を表示するため</li>
+  <li>アプリの入れ直しなどで、1日に決まった数より多く塗られるのを防ぐため(名前のない番号)</li>
   <li>通報を確かめ、決まりに反したマスを消したり、塗った人の参加を止めたりするため</li>
-  <li>入れ直しなどによる不正と、サーバーへの過度な負荷を防ぐため</li>
+  <li>そのほかの不正と、サーバーへの過度な負荷を防ぐため</li>
   <li>広告を表示し、本アプリを無料で提供し続けるため</li>
 </ul>
 <p>これ以外の目的では利用しません。塗ったマスや参加の記録を、広告のために使うことはありません。</p>
@@ -188,8 +189,8 @@
 </table>
 <p>サーバーから消した情報も、復元用の控えに最大30日間残ることがあります。</p>
 <ul>
-  <li><strong>端末の中の情報を消す:</strong> 端末の「設定」→「アプリ」→「WORLD CANVAS」→「ストレージ」→「データを消去」、またはアンインストールで消えます(「4」のバックアップは別に消してください)。消すと、名前のない番号も新しくなり、報酬などの記録は引き継がれません。</li>
-  <li><strong>サーバーの情報を消してほしい:</strong> 下記の窓口へご連絡ください。当方は利用者の名前や連絡先を持たないため、作品の番号、塗ったマスの場所、塗った日を教えてください。<strong>ご本人のものと確かめられた範囲で</strong>対応します。端末の中の情報を消すと確かめにくくなるので、先にご連絡ください。</li>
+  <li><strong>端末の中の情報を消す:</strong> 端末の「設定」→「アプリ」→「WORLD CANVAS」→「ストレージ」→「データを消去」、またはアンインストールで消えます(「4」のバックアップは別に消してください)。消したあとに同じ端末でもう一度使うと、名前のない番号は同じになり、サーバーにある参加の記録が続きます。端末を初期化すると、番号は新しくなります。</li>
+  <li><strong>サーバーの情報を消してほしい:</strong> 下記の窓口へご連絡ください。当方は利用者の名前や連絡先を持たないため、作品の番号、塗ったマスの場所、塗った日を教えてください。<strong>ご本人のものと確かめられた範囲で</strong>対応します。</li>
 </ul>
 
 <h2>8. 安全管理措置</h2>
@@ -225,16 +226,16 @@
 <p>This policy covers the Android app <strong>WORLD CANVAS</strong> (<code>app.primarydice.worldcanvas</code>) by <strong>Primary Dice</strong> ("we"), based in Japan. People around the world paint one cell a day to complete one picture together. The Japanese text above is the authoritative version.</p>
 <ul>
   <li><strong>No account.</strong> We do not collect your name, email address, phone number, GPS location, contacts, photos, or payment information.</li>
-  <li><strong>What our server stores.</strong> A nameless ID (your app creates a random number; the server stores only an irreversible hash of it); each cell you paint, with its position, color, time, country or region, and whether others may repaint it, including cells that were later painted over; your participation record (last day painted, total cells, login days, reward cells, the day you earned a cell from a video, and whether you are suspended); reports you send and people you hide.</li>
+  <li><strong>What our server stores.</strong> A nameless ID, made from the Android ID that Android assigns for each combination of device, app and user. It is irreversibly hashed on your device and hashed again on our server, so we never receive the Android ID itself. If the Android ID is unavailable, the app uses a random number. The nameless ID stays the same if you reinstall the app, which prevents people from painting more than their daily cells, and is never linked to your advertising ID; each cell you paint, with its position, color, time, country or region, and whether others may repaint it, including cells that were later painted over; your participation record (last day painted, total cells, login days, reward cells, the day you earned a cell from a video, and whether you are suspended); reports you send and people you hide.</li>
   <li><strong>What other people can see.</strong> The position, color, time, country or region of each cell, whether it can be repainted, and cell totals per country. We never show who painted a cell or who reported it. The picture is public, so please do not draw personal information.</li>
   <li><strong>IP address.</strong> We use it to estimate your country or region and to limit abuse. We do not store it as is: we keep only an irreversible value mixed with a secret that changes daily, and delete it at the first use of the service after the date (UTC) changes. Request logging that would contain IP addresses is turned off.</li>
-  <li><strong>Stored only on your device.</strong> The original value of your nameless ID (sent when the app talks to our server, but not stored there), your last color and repaint choice, your agreement to the rules, and the notification setting. If Android backup is on, these may be saved to your own Google account and moved to a new device. We cannot see backups.</li>
+  <li><strong>Stored only on your device.</strong> The hashed form of your nameless ID (sent when the app talks to our server, which stores only a further hash of it), your last color and repaint choice, your agreement to the rules, and the notification setting. If Android backup is on, these may be saved to your own Google account and moved to a new device. We cannot see backups.</li>
   <li><strong>Notifications.</strong> We ask for permission only when you tap the button to be notified. Notifications are scheduled on your device, without our server. You can turn them off under "About".</li>
   <li><strong>Advertising.</strong> Google AdMob shows a banner at the bottom of the screen, and a video only if you choose to watch one for an extra cell. Google collects your advertising ID, IP address and approximate region, general device information, and records of ad views, clicks and completed videos. For videos, we give Google a one-time code, and Google notifies our server when the video is completed. The notice does not contain your advertising ID. We never use your cells or participation record for advertising. You can reset or delete your advertising ID in your device settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</li>
   <li><strong>Consent.</strong> Where consent is required before ads (such as the EEA, the UK and Switzerland), a Google consent form appears. You can paint without consenting, and can change your choice at any time under "About".</li>
   <li><strong>Sharing.</strong> We do not sell your information. Our server runs on Cloudflare, Inc., which processes data for us (<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>). Otherwise we share information only as described here or when required by law. We use no analytics or crash reporting tools.</li>
   <li><strong>Retention.</strong> Cells, participation records, reports and hidden people are kept until we end the service. Unused video codes are deleted after about two days. Deleted data may remain in recovery copies for up to 30 days.</li>
-  <li><strong>Deletion.</strong> Clear the app's data or uninstall it to remove what is on your device. To ask us to delete data on our server, email us with the canvas number, the position of your cells and the days you painted them. We hold no name or contact details, so we can act only where we can confirm the data is yours. Please contact us before clearing the app's data.</li>
+  <li><strong>Deletion.</strong> Clear the app's data or uninstall it to remove what is on your device. If you use the app again on the same device, your nameless ID is the same and your participation record on our server continues. A factory reset gives you a new ID. To ask us to delete data on our server, email us with the canvas number, the position of your cells and the days you painted them. We hold no name or contact details, so we can act only where we can confirm the data is yours.</li>
   <li><strong>Your rights.</strong> Depending on where you live (for example under the GDPR), you may ask for access, correction, deletion or restriction, or object, and you may complain to your local supervisory authority. Our legal bases are providing the service (the picture, rewards, participation record), our legitimate interest in preventing abuse and keeping the service safe (limits, reports), and your consent for advertising.</li>
   <li><strong>International transfer.</strong> Data may be stored and processed outside your country, by Cloudflare and Google, including in the United States.</li>
   <li><strong>Security.</strong> Communication is encrypted, and administrative functions require a key held only by us.</li>
