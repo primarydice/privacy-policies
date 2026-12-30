@@ -14,7 +14,7 @@
     -webkit-text-size-adjust: 100%;
   }
   h1 { font-size: 25px; border-bottom: 3px solid #0f172a; padding-bottom: 10px; margin-bottom: 8px; }
-  h2 { font-size: 19px; margin-top: 40px; color: #0f172a; border-left: 5px solid #0f172a; padding-left: 10px; }
+  h2 { font-size: 19px; margin-top: 40px; color: #0f172a; border-inline-start: 5px solid #0f172a; padding-inline-start: 10px; }
   h3 { font-size: 16px; margin-top: 26px; color: #334155; }
   p, li, td, th { font-size: 15px; }
   .meta { color: #64748b; font-size: 13px; margin: 0 0 4px; }
@@ -25,7 +25,7 @@
   th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; vertical-align: top; }
   th { background: #f1f5f9; font-weight: 600; }
   td.wrap, th.wrap { white-space: normal; min-width: 210px; }
-  ul { padding-left: 22px; }
+  ul { padding: 0; padding-inline-start: 22px; }
   li { margin-bottom: 6px; }
   code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
   .contact { background: #0f172a; color: #f8fafc; border-radius: 8px; padding: 18px 20px; }
@@ -33,10 +33,11 @@
   hr { border: 0; border-top: 1px solid #e2e8f0; margin: 48px 0 32px; }
   .en { color: #475569; font-size: 14px; }
   .en h2 { font-size: 17px; }
+  :lang(ru), :lang(hi), :lang(ur), :lang(bn), :lang(am) { font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, sans-serif; }
   @media (prefers-color-scheme: dark) {
     body { color: #e2e8f0; background: #0f172a; }
     h1 { border-bottom-color: #e2e8f0; }
-    h2 { color: #f1f5f9; border-left-color: #94a3b8; }
+    h2 { color: #f1f5f9; border-inline-start-color: #94a3b8; }
     h3 { color: #cbd5e1; }
     .meta, .en { color: #94a3b8; }
     .box { background: #1e293b; border-color: #334155; }
@@ -81,7 +82,7 @@
 <p class="meta">対象アプリ: WORLD BOTTLE(Android アプリ / パッケージ名 <code>app.primarydice.worldbottle</code>)</p>
 <p class="meta">提供者(デベロッパー): Primary Dice</p>
 <p class="meta">制定日: 2026年12月30日 / 最終更新日: 2026年12月30日</p>
-<p class="meta">Other languages: <a href="#en" lang="en">English</a> · <a href="#zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="#zh-Hans" lang="zh-Hans">简体中文</a> · <a href="#ko" lang="ko">한국어</a> · <a href="#es" lang="es">Español</a> · <a href="#fr" lang="fr">Français</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#pt" lang="pt-BR">Português</a> · <a href="#it" lang="it">Italiano</a></p>
+<p class="meta">Other languages: <a href="#en" lang="en">English</a> · <a href="#zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="#zh-Hans" lang="zh-Hans">简体中文</a> · <a href="#ko" lang="ko">한국어</a> · <a href="#es" lang="es">Español</a> · <a href="#fr" lang="fr">Français</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#pt" lang="pt-BR">Português</a> · <a href="#it" lang="it">Italiano</a> · <a href="#hi" lang="hi">हिन्दी</a> · <a href="#id" lang="id">Bahasa Indonesia</a> · <a href="#ur" lang="ur">اردو</a> · <a href="#bn" lang="bn">বাংলা</a> · <a href="#ru" lang="ru">Русский</a> · <a href="#am" lang="am">አማርኛ</a></p>
 
 <p>本プライバシーポリシー(以下「本ポリシー」)は、上記提供者(以下「当方」)が提供する Android アプリケーション「WORLD BOTTLE」(以下「本アプリ」)における、利用者の情報の取り扱いについて定めるものです。本アプリは、手紙をボトルに入れて海へ流したり、いまいる町に置いたりすると、世界のだれかが開けて読み、1週間の旅をして帰ってくるアプリです。18歳以上の方だけが利用できます。本アプリをインストールしてご利用になった場合、本ポリシーの内容に同意いただいたものとみなします。</p>
 
@@ -676,6 +677,258 @@
   <li><strong>I tuoi diritti:</strong> a seconda di dove vivi, puoi chiedere l’accesso, la rettifica, la cancellazione o la limitazione, opporti al trattamento e presentare un reclamo all’autorità per la protezione dei dati del tuo paese. Puoi revocare il consenso in qualsiasi momento, nelle impostazioni del dispositivo o in «Informazioni sull’app».</li>
   <li><strong>Minori:</strong> l’app è riservata a chi ha almeno 18 anni. Se veniamo a sapere che la usa una persona con meno di 18 anni, rimuoviamo le sue lettere e ne sospendiamo l’accesso. Vedi <a href="worldbottle-child-safety.html#it">Sicurezza dei minori</a>.</li>
   <li><strong>Modifiche:</strong> le pubblichiamo in questa pagina e aggiorniamo la data.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="hi" lang="hi">
+<h2>निजता नीति (हिन्दी में छोटा रूप)</h2>
+<p>यह छोटा रूप है, जिसमें सभी ज़रूरी बातें हैं। पूरा पाठ <a href="#en">अंग्रेज़ी</a> और जापानी में है। अगर कहीं फ़र्क हो, तो जापानी पाठ मान्य होगा।</p>
+<p>लागू होने और आख़िरी बदलाव की तारीख़: 30 दिसंबर 2026।</p>
+<ul>
+  <li><strong>हम कौन हैं:</strong> Primary Dice, जापान में स्थित (“हम”)। यह नीति Android ऐप WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) पर लागू होती है, जो सिर्फ़ 18 साल और उससे बड़े लोगों के लिए है। संपर्क: <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
+  <li><strong>हम क्या इकट्ठा नहीं करते:</strong> खाता नहीं बनता। हम आपका नाम, जन्मतिथि, ईमेल पता, फ़ोन नंबर, सटीक लोकेशन, संपर्क सूची या भुगतान की जानकारी इकट्ठा नहीं करते।</li>
+  <li><strong>हमारा सर्वर क्या रखता है:</strong>
+    <ul>
+      <li>एक बिना नाम की पहचान संख्या, जो Android ID से बनती है और ऐसे बदल दी जाती है कि उससे असली ID वापस नहीं निकाली जा सकती। इसे आपकी विज्ञापन ID से कभी नहीं जोड़ा जाता</li>
+      <li>आपकी भेजी या जोड़ी हुई चिट्ठियाँ: टेक्स्ट, भाषा, फ़ोटो, बोतल का रंग, तारीख़ और समय, देश या क्षेत्र, और सफ़र</li>
+      <li>शहर में रखी हुई बोतलें: लोकेशन, जो लगभग 1 किमी के चौकोर में बदल दी जाती है, और शहर का नाम</li>
+      <li>आपकी खोली हुई बोतलें: देश या क्षेत्र, तारीख़ और समय, आप कौन-से नंबर के पाठक हैं, चुने हुए शब्द, और क्या “और दूर तक” दबाया गया</li>
+      <li>आपकी सेटिंग और इस्तेमाल का रिकॉर्ड (आख़िरी बार किस दिन चिट्ठी भेजी या बोतलें खोलीं, क्या आपका इस्तेमाल रोका गया है, वगैरह)</li>
+      <li>सुरक्षा के रिकॉर्ड: उन चिट्ठियों पर निशान जो नियम तोड़ सकती हैं, या जिनसे लगे कि लिखने वाला तकलीफ़ में है या 18 साल से छोटा है; रिपोर्ट; छिपाए गए लोग; और क्या आपको हेल्पलाइन दिखानी है</li>
+    </ul></li>
+  <li><strong>दूसरे लोग क्या देख सकते हैं:</strong> बोतल खोलने वाला चिट्ठी पढ़ सकता है और (हमारी जाँच के बाद) फ़ोटो देख सकता है, साथ में लिखने वाले का देश या क्षेत्र, तारीख़ और समय। उसे हर पाठक का देश या क्षेत्र, तारीख़ और समय, चुने हुए शब्द और जोड़ी हुई चिट्ठियाँ भी दिखती हैं। शहर में रखी हुई बोतलें पूरी दुनिया को नक्शे पर दिखती हैं, शहर के नाम और लगभग 1 किमी के चौकोर वाली लोकेशन के साथ। सफ़र पूरा होने के बाद वे “शहर की याद” बनकर नक्शे पर रहती हैं। 50 लोगों की पढ़ी हुई बोतलें “बोतलों का संग्रहालय” में जाती हैं, जहाँ कोई भी उन्हें पढ़ सकता है। आपकी पहचान संख्या या रिपोर्ट करने वाले को हम कभी नहीं दिखाते। “मेरा देश छिपाएँ” चालू हो, तो हम आपका देश या क्षेत्र न रखते हैं, न दिखाते हैं। चिट्ठी या फ़ोटो में निजी जानकारी न डालें, और ऐसी फ़ोटो न जोड़ें जिनमें चेहरे, पते या संपर्क की जानकारी दिखे।</li>
+  <li><strong>सुरक्षा जाँच:</strong> चिट्ठी भेजने से पहले सर्वर उसे शब्दों की एक सूची से मिलाता है (AI का इस्तेमाल नहीं होता)। हर फ़ोटो हम ख़ुद जाँचते हैं। हम चिट्ठियाँ पढ़ सकते हैं, जैसे रिपोर्ट की गई, निशान वाली या हाल की चिट्ठियाँ। रिपोर्ट की गई चिट्ठियाँ और फ़ोटो हमारी जाँच होने तक अपने आप छिप सकती हैं। मरने की इच्छा वाली चिट्ठियाँ नहीं भेजी जा सकतीं; ऐसे में हम हेल्पलाइन दिखाते हैं, और उन्हें आपकी चिट्ठी या जानकारी कभी नहीं भेजते। नियम तोड़ने वाली चीज़ें हम हटा देते हैं, भेजने वाले का इस्तेमाल रोक सकते हैं, और ग़ैरक़ानूनी सामग्री की सूचना पुलिस या दूसरे अधिकारियों को दे सकते हैं।</li>
+  <li><strong>IP पता:</strong> इससे हम आपके देश या क्षेत्र का अंदाज़ा लगाते हैं और दुरुपयोग रोकते हैं। हम सिर्फ़ एक बदला हुआ मान रखते हैं, जिससे असली पता वापस नहीं निकाला जा सकता, और तारीख़ (UTC) बदलने के बाद उसे मिटा देते हैं।</li>
+  <li><strong>लोकेशन:</strong> सिर्फ़ अनुमानित, और सिर्फ़ आपकी अनुमति से: जब आप “मेरी लोकेशन इस्तेमाल करें” या “शहर में रखें” दबाएँ, और उसके बाद जब आप “धरती” वाली स्क्रीन खोलें। आपके फ़ोन पर ही इसे लगभग 1 किमी के चौकोर में बदल दिया जाता है; असली लोकेशन न कभी रखी जाती है, न भेजी जाती है। ऐप बंद होने पर इसका इस्तेमाल नहीं होता।</li>
+  <li><strong>सूचनाएँ:</strong> सिर्फ़ जब आप इन्हें चालू करें। तब आपका फ़ोन दिन में दो बार हमारे सर्वर से पूछता है, ऐप बंद होने पर भी, और सिर्फ़ बिना नाम की पहचान संख्या और पिछली बार पूछने का समय भेजता है।</li>
+  <li><strong>जानकारी किसे मिलती है:</strong>
+    <ul>
+      <li>Cloudflare, Inc.: हमारी ओर से हमारा सर्वर चलाता है (<a href="https://www.cloudflare.com/privacypolicy/">निजता नीति</a>)</li>
+      <li>OpenFreeMap (Hyperknot Software Kft., हंगरी): नक्शा देता है। उसे नक्शे का दिखाया जा रहा हिस्सा, आपका IP पता, और आपके फ़ोन और उसके वेब घटक का प्रकार और वर्शन मिलता है (<a href="https://openfreemap.org/privacy/">निजता नीति</a>)</li>
+      <li>Google: विज्ञापन (AdMob) और सहमति का फ़ॉर्म देता है। वह विज्ञापन ID और ऐसी दूसरी पहचान संख्याएँ, IP पता और अनुमानित क्षेत्र, फ़ोन की जानकारी, और देखे या दबाए गए विज्ञापनों और ऐप खुलने के रिकॉर्ड इकट्ठा करता है (<a href="https://policies.google.com/technologies/partner-sites">Google यह जानकारी कैसे इस्तेमाल करता है</a>)</li>
+      <li>अनुवाद ऐप: सिर्फ़ जब आप “अनुवाद ऐप में खोलें” दबाएँ, तब चिट्ठी का टेक्स्ट आपके फ़ोन के अनुवाद ऐप को दिया जाता है</li>
+    </ul>
+    आपकी चिट्ठियाँ, फ़ोटो या बोतल रखने की जगहें हम Google को कभी नहीं देते। हम आपकी जानकारी नहीं बेचते, और इस्तेमाल का विश्लेषण करने वाले टूल नहीं लगाते। इसके अलावा हम जानकारी सिर्फ़ तब देते हैं जब क़ानून माँगे, या जब किसी बच्चे की सुरक्षा या किसी की जान बचाने के लिए ज़रूरी हो।</li>
+  <li><strong>विज्ञापनों के लिए सहमति:</strong> जहाँ ज़रूरी है (यूरोपीय आर्थिक क्षेत्र, ब्रिटेन, स्विट्ज़रलैंड वगैरह), वहाँ एक फ़ॉर्म दिखता है। सहमति दिए बिना भी चिट्ठियाँ भेजी और बोतलें खोली जा सकती हैं, और “ऐप के बारे में” में अपना फ़ैसला कभी भी बदला जा सकता है।</li>
+  <li><strong>मक़सद और क़ानूनी आधार:</strong> सेवा देना (चिट्ठियाँ, फ़ोटो, पढ़ने के रिकॉर्ड, सेटिंग); आपकी सहमति (लोकेशन, सूचनाएँ, विज्ञापन); दुरुपयोग रोकने और सेवा को सुरक्षित रखने का हमारा वैध हित; क़ानूनी ज़िम्मेदारियाँ।</li>
+  <li><strong>दूसरे देश:</strong> जानकारी आपके देश के बाहर रखी और इस्तेमाल की जा सकती है, जैसे अमेरिका, जर्मनी और फ़िनलैंड में।</li>
+  <li><strong>कब तक रखी जाती है:</strong> जब तक आप उसे न मिटाएँ या सेवा बंद न हो। बोतल मिटाने पर टेक्स्ट, फ़ोटो, शहर और लोकेशन तुरंत मिट जाते हैं; बाक़ी रिकॉर्ड सबसे छिपा दिए जाते हैं और 90 दिन बाद मिटा दिए जाते हैं। अगर किसी चिट्ठी की रिपोर्ट हुई हो और हमने उसे अभी न जाँचा हो, तो आपके मिटाने पर भी हम उसका टेक्स्ट और फ़ोटो 90 दिन तक रखते हैं (दूसरों को वह तुरंत दिखनी बंद हो जाती है)। जो हम हटाते हैं, वह भी 90 दिन बाद मिटा दिया जाता है। जगह कम पड़ने पर, सफ़र ख़त्म होने के 30 दिन बाद हम फ़ोटो पहले मिटा सकते हैं। मिटाई हुई जानकारी रिकवरी कॉपी में 30 दिन तक रह सकती है।</li>
+  <li><strong>कैसे मिटाएँ:</strong> “संग्रह” से अपनी बोतल खोलें और “⋯” → “मेरी चिट्ठी मिटाएँ” दबाएँ। ऐप हटाने पर फ़ोन में रखी जानकारी मिट जाती है (Android बैकअप चालू हो, तो आपके अपने Google खाते में एक कॉपी रह सकती है)। हमारे सर्वर की दूसरी जानकारी मिटवाने के लिए, अपनी भेजी हुई किसी चिट्ठी का टेक्स्ट और भेजने का दिन हमें लिखें।</li>
+  <li><strong>आपके अधिकार:</strong> आप जहाँ रहते हैं, उसके हिसाब से आप अपनी जानकारी देखने, सुधारने, मिटाने या उसका इस्तेमाल सीमित करने के लिए कह सकते हैं, उसके इस्तेमाल पर आपत्ति कर सकते हैं, और अपने देश के डेटा सुरक्षा प्राधिकरण से शिकायत कर सकते हैं। सहमति कभी भी वापस ली जा सकती है, फ़ोन की सेटिंग में या “ऐप के बारे में” में।</li>
+  <li><strong>बच्चे:</strong> यह ऐप सिर्फ़ 18 साल और उससे बड़े लोगों के लिए है। अगर हमें पता चले कि 18 साल से छोटा कोई इसे इस्तेमाल कर रहा है, तो हम उसकी चिट्ठियाँ हटा देते हैं और उसका इस्तेमाल रोक देते हैं। देखें: <a href="worldbottle-child-safety.html#hi">बच्चों की सुरक्षा</a>।</li>
+  <li><strong>बदलाव:</strong> हम उन्हें इसी पेज पर लिखते हैं और तारीख़ बदलते हैं।</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="id" lang="id">
+<h2>Kebijakan privasi (versi singkat dalam bahasa Indonesia)</h2>
+<p>Ini versi singkat yang memuat semua hal penting. Teks lengkapnya tersedia dalam <a href="#en">bahasa Inggris</a> dan bahasa Jepang. Jika ada perbedaan, teks bahasa Jepang yang berlaku.</p>
+<p>Mulai berlaku dan terakhir diperbarui: 30 Desember 2026.</p>
+<ul>
+  <li><strong>Siapa kami:</strong> Primary Dice, berada di Jepang (“kami”). Kebijakan ini berlaku untuk aplikasi Android WORLD BOTTLE (<code>app.primarydice.worldbottle</code>), yang hanya untuk usia 18 tahun ke atas. Kontak: <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
+  <li><strong>Yang tidak kami kumpulkan:</strong> tidak ada akun. Kami tidak mengumpulkan nama, tanggal lahir, alamat email, nomor telepon, lokasi yang tepat, daftar kontak, maupun data pembayaranmu.</li>
+  <li><strong>Yang disimpan server kami:</strong>
+    <ul>
+      <li>ID tanpa nama, dibuat dari Android ID dan diubah sehingga tidak bisa dikembalikan. ID ini tidak pernah dihubungkan dengan ID iklanmu</li>
+      <li>Surat yang kamu kirim atau selipkan: teks, bahasa, foto, warna botol, tanggal dan jam, negara atau wilayah, serta perjalanannya</li>
+      <li>Botol yang kamu taruh di kota: lokasi yang dibulatkan menjadi kotak sekitar 1 km, dan nama kotanya</li>
+      <li>Botol yang kamu buka: negara atau wilayah, tanggal dan jam, kamu pembaca ke berapa, kata yang dipilih, dan apakah kamu menekan “Lebih jauh lagi”</li>
+      <li>Pengaturan dan catatan pemakaianmu (hari terakhir kamu mengirim surat atau membuka botol, apakah aksesmu dihentikan, dan sebagainya)</li>
+      <li>Catatan keamanan: tanda pada surat yang mungkin melanggar aturan, atau yang menunjukkan bahwa penulisnya sedang sangat tertekan atau belum berusia 18 tahun; laporan; orang yang kamu sembunyikan; dan apakah layanan bantuan perlu ditampilkan kepadamu</li>
+    </ul></li>
+  <li><strong>Yang bisa dilihat orang lain:</strong> orang yang membuka botol bisa membaca suratnya dan melihat fotonya (setelah kami periksa), beserta negara atau wilayah penulisnya, tanggal, dan jamnya. Ia juga melihat negara atau wilayah, tanggal dan jam, kata, dan surat dari setiap pembaca. Botol yang ditaruh di kota muncul di peta di seluruh dunia, dengan nama kota dan lokasi yang sudah dibulatkan. Setelah perjalanannya selesai, botol itu tetap ada di peta sebagai “Kenangan kota”. Botol yang dibaca 50 orang masuk ke “Museum botol”, dan siapa pun bisa membacanya di sana. Kami tidak pernah menampilkan ID-mu atau siapa yang melapor. Jika “Sembunyikan negaraku” aktif, kami tidak menyimpan dan tidak menampilkan negara atau wilayahmu. Jangan menulis data pribadi di surat atau foto, dan jangan menyertakan foto yang memperlihatkan wajah, alamat, atau kontak.</li>
+  <li><strong>Pemeriksaan keamanan:</strong> sebelum surat dikirim, server mencocokkannya dengan daftar kata (tanpa AI). Setiap foto kami periksa sendiri. Kami bisa membaca surat, misalnya yang dilaporkan, yang bertanda, atau yang baru. Surat dan foto yang dilaporkan bisa disembunyikan otomatis sampai kami memeriksanya. Surat tentang keinginan untuk mati tidak bisa dikirim; kami menampilkan layanan bantuan, dan tidak pernah mengirimkan surat atau datamu kepada layanan itu. Kami menghapus yang melanggar aturan, bisa menghentikan akses pengirimnya, dan bisa melaporkan konten ilegal kepada polisi atau pihak berwenang lainnya.</li>
+  <li><strong>Alamat IP:</strong> kami memakainya untuk memperkirakan negara atau wilayahmu dan untuk mencegah penyalahgunaan. Yang disimpan hanya nilai yang tidak bisa dikembalikan ke alamat aslinya, dan nilai itu dihapus setelah tanggal (UTC) berganti.</li>
+  <li><strong>Lokasi:</strong> hanya lokasi perkiraan dan hanya dengan izinmu: saat kamu menekan “Pakai lokasiku” atau “Taruh di kota ini”, dan sesudah itu saat kamu membuka layar “Bumi”. Lokasi dibulatkan di perangkatmu menjadi kotak sekitar 1 km; lokasi aslinya tidak pernah disimpan atau dikirim. Lokasi tidak dipakai saat aplikasi ditutup.</li>
+  <li><strong>Notifikasi:</strong> hanya kalau kamu mengaktifkannya. Perangkatmu lalu menghubungi server kami dua kali sehari, juga saat aplikasi ditutup, dan hanya mengirim ID tanpa nama serta waktu pengecekan terakhir.</li>
+  <li><strong>Siapa yang menerima data:</strong>
+    <ul>
+      <li>Cloudflare, Inc.: menjalankan server kami atas nama kami (<a href="https://www.cloudflare.com/privacypolicy/">kebijakan privasi</a>)</li>
+      <li>OpenFreeMap (Hyperknot Software Kft., Hungaria): menyediakan peta. Mereka menerima bagian peta yang ditampilkan, alamat IP-mu, serta jenis dan versi perangkat dan komponen webnya (<a href="https://openfreemap.org/privacy/">kebijakan privasi</a>)</li>
+      <li>Google: menyediakan iklan (AdMob) dan formulir persetujuan. Google mengumpulkan ID iklan dan pengenal serupa, alamat IP dan perkiraan wilayah, informasi perangkat, serta catatan iklan yang dilihat atau ditekan dan catatan pembukaan aplikasi (<a href="https://policies.google.com/technologies/partner-sites">cara Google memakai data ini</a>)</li>
+      <li>Aplikasi terjemahan: hanya kalau kamu menekan “Buka di aplikasi terjemahan”, teks surat diteruskan ke aplikasi terjemahan di perangkatmu</li>
+    </ul>
+    Kami tidak pernah memberikan surat, foto, atau tempat kamu menaruh botol kepada Google. Kami tidak menjual datamu dan tidak memakai alat analisis. Selain itu, kami hanya membagikan data jika diwajibkan oleh hukum, atau jika diperlukan untuk melindungi keselamatan anak atau nyawa seseorang.</li>
+  <li><strong>Persetujuan iklan:</strong> di tempat yang mewajibkannya (Wilayah Ekonomi Eropa, Inggris Raya, Swiss, dan sebagainya), sebuah formulir ditampilkan. Kamu tetap bisa mengirim surat dan membuka botol tanpa memberi persetujuan, dan bisa mengubah pilihanmu kapan saja di “Tentang aplikasi”.</li>
+  <li><strong>Tujuan dan dasar hukum:</strong> menyediakan layanan (surat, foto, catatan bacaan, pengaturan); persetujuanmu (lokasi, notifikasi, iklan); kepentingan sah kami untuk mencegah penyalahgunaan dan menjaga keamanan layanan; kewajiban hukum.</li>
+  <li><strong>Negara lain:</strong> data bisa disimpan dan diproses di luar negaramu, misalnya di Amerika Serikat, Jerman, dan Finlandia.</li>
+  <li><strong>Berapa lama disimpan:</strong> sampai kamu menghapusnya atau layanan ini berakhir. Kalau kamu menghapus botol, teks, foto, nama kota, dan lokasinya langsung dihapus; catatan lainnya disembunyikan dari semua orang dan dihapus setelah 90 hari. Kalau sebuah surat sudah dilaporkan dan belum kami periksa, teks dan fotonya kami simpan selama 90 hari meskipun kamu menghapusnya (orang lain langsung tidak bisa melihatnya). Yang kami hapus juga hilang setelah 90 hari. Kalau ruang penyimpanan hampir habis, kami bisa menghapus foto lebih awal, setelah 30 hari sejak perjalanannya selesai. Data yang sudah dihapus bisa tersisa di salinan pemulihan sampai 30 hari.</li>
+  <li><strong>Cara menghapus:</strong> buka botolmu dari “Koleksi”, lalu tekan “⋯” → “Hapus suratku”. Kalau aplikasi dihapus, data di perangkatmu ikut terhapus (kalau cadangan Android aktif, salinannya bisa tersisa di akun Google-mu sendiri). Untuk data lain di server kami, kirimkan kepada kami teks salah satu surat yang pernah kamu kirim dan hari pengirimannya.</li>
+  <li><strong>Hakmu:</strong> tergantung tempat tinggalmu, kamu bisa meminta akses, perbaikan, penghapusan, atau pembatasan, menolak pemrosesan data, dan mengadu kepada otoritas pelindungan data di negaramu. Persetujuan bisa ditarik kapan saja, di pengaturan perangkat atau di “Tentang aplikasi”.</li>
+  <li><strong>Anak-anak:</strong> aplikasi ini hanya untuk usia 18 tahun ke atas. Kalau kami mengetahui ada orang di bawah 18 tahun yang memakainya, kami menghapus surat-suratnya dan menghentikan aksesnya. Lihat <a href="worldbottle-child-safety.html#id">Keselamatan anak</a>.</li>
+  <li><strong>Perubahan:</strong> kami menuliskannya di halaman ini dan memperbarui tanggalnya.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="ur" lang="ur" dir="rtl">
+<h2>رازداری کی پالیسی (اردو میں مختصر شکل)</h2>
+<p>یہ مختصر شکل ہے، جس میں تمام ضروری باتیں ہیں۔ پورا متن <a href="#en">انگریزی</a> اور جاپانی میں ہے۔ کہیں فرق ہو تو جاپانی متن معتبر ہوگا۔</p>
+<p>نافذ ہونے اور آخری تبدیلی کی تاریخ: 30 دسمبر 2026۔</p>
+<ul>
+  <li><strong>ہم کون ہیں:</strong> Primary Dice، جاپان میں (“ہم”)۔ یہ پالیسی Android ایپ WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) کے لیے ہے، جو صرف 18 سال اور اس سے بڑے لوگوں کے لیے ہے۔ رابطہ: <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
+  <li><strong>ہم کیا جمع نہیں کرتے:</strong> اکاؤنٹ نہیں بنتا۔ ہم آپ کا نام، تاریخ پیدائش، ای میل پتہ، فون نمبر، درست مقام، رابطوں کی فہرست یا ادائیگی کی معلومات جمع نہیں کرتے۔</li>
+  <li><strong>ہمارا سرور کیا رکھتا ہے:</strong>
+    <ul>
+      <li>ایک بے نام شناخت، جو Android ID سے بنتی ہے اور ایسے بدل دی جاتی ہے کہ اصل ID واپس نہیں نکالی جا سکتی۔ اسے آپ کی اشتہاری ID سے کبھی نہیں جوڑا جاتا</li>
+      <li>آپ کے بھیجے یا شامل کیے ہوئے خط: متن، زبان، تصویر، بوتل کا رنگ، تاریخ اور وقت، ملک یا علاقہ، اور سفر</li>
+      <li>شہر میں رکھی ہوئی بوتلیں: مقام، جسے تقریباً 1 کلومیٹر کے مربع میں بدل دیا جاتا ہے، اور شہر کا نام</li>
+      <li>آپ کی کھولی ہوئی بوتلیں: ملک یا علاقہ، تاریخ اور وقت، آپ کس نمبر کے پڑھنے والے ہیں، چنے ہوئے الفاظ، اور کیا “اور دور تک” دبایا گیا</li>
+      <li>آپ کی سیٹنگز اور استعمال کا ریکارڈ (آخری بار کس دن خط بھیجا یا بوتلیں کھولیں، کیا آپ کا استعمال روکا گیا ہے، وغیرہ)</li>
+      <li>حفاظت کے ریکارڈ: ان خطوں پر نشان جو قواعد توڑ سکتے ہیں، یا جن سے لگے کہ لکھنے والا تکلیف میں ہے یا 18 سال سے چھوٹا ہے؛ رپورٹیں؛ چھپائے گئے لوگ؛ اور کیا آپ کو ہیلپ لائن دکھانی ہے</li>
+    </ul></li>
+  <li><strong>دوسرے لوگ کیا دیکھ سکتے ہیں:</strong> بوتل کھولنے والا خط پڑھ سکتا ہے اور (ہماری جانچ کے بعد) تصویر دیکھ سکتا ہے، ساتھ میں لکھنے والے کا ملک یا علاقہ، تاریخ اور وقت۔ اسے ہر پڑھنے والے کا ملک یا علاقہ، تاریخ اور وقت، چنے ہوئے الفاظ اور شامل کیے ہوئے خط بھی نظر آتے ہیں۔ شہر میں رکھی ہوئی بوتلیں پوری دنیا کو نقشے پر نظر آتی ہیں، شہر کے نام اور تقریباً 1 کلومیٹر کے مربع والے مقام کے ساتھ۔ سفر پورا ہونے کے بعد وہ “شہر کی یاد” بن کر نقشے پر رہتی ہیں۔ 50 لوگوں کی پڑھی ہوئی بوتلیں “بوتلوں کا عجائب گھر” میں جاتی ہیں، جہاں کوئی بھی انہیں پڑھ سکتا ہے۔ آپ کی شناخت یا رپورٹ کرنے والے کو ہم کبھی نہیں دکھاتے۔ “میرا ملک چھپائیں” چالو ہو تو ہم آپ کا ملک یا علاقہ نہ رکھتے ہیں، نہ دکھاتے ہیں۔ خط یا تصویر میں ذاتی معلومات نہ ڈالیں، اور ایسی تصویر شامل نہ کریں جس میں چہرے، پتے یا رابطے کی معلومات نظر آئیں۔</li>
+  <li><strong>حفاظتی جانچ:</strong> خط بھیجنے سے پہلے سرور اسے الفاظ کی ایک فہرست سے ملاتا ہے (AI استعمال نہیں ہوتی)۔ ہر تصویر ہم خود جانچتے ہیں۔ ہم خط پڑھ سکتے ہیں، جیسے رپورٹ کیے گئے، نشان والے یا حالیہ خط۔ رپورٹ کیے گئے خط اور تصویریں ہماری جانچ تک خود بخود چھپ سکتی ہیں۔ مرنے کی خواہش والے خط نہیں بھیجے جا سکتے؛ ایسے میں ہم ہیلپ لائن دکھاتے ہیں، اور انہیں آپ کا خط یا معلومات کبھی نہیں بھیجتے۔ قواعد توڑنے والی چیزیں ہم ہٹا دیتے ہیں، بھیجنے والے کا استعمال روک سکتے ہیں، اور غیر قانونی مواد کی اطلاع پولیس یا دوسرے حکام کو دے سکتے ہیں۔</li>
+  <li><strong>IP پتہ:</strong> اس سے ہم آپ کے ملک یا علاقے کا اندازہ لگاتے ہیں اور غلط استعمال روکتے ہیں۔ ہم صرف ایک بدلی ہوئی قدر رکھتے ہیں، جس سے اصل پتہ واپس نہیں نکالا جا سکتا، اور تاریخ (UTC) بدلنے کے بعد اسے مٹا دیتے ہیں۔</li>
+  <li><strong>مقام:</strong> صرف اندازاً، اور صرف آپ کی اجازت سے: جب آپ “میرا مقام استعمال کریں” یا “شہر میں رکھیں” دبائیں، اور اس کے بعد جب آپ “زمین” والی اسکرین کھولیں۔ آپ کے فون پر ہی اسے تقریباً 1 کلومیٹر کے مربع میں بدل دیا جاتا ہے؛ اصل مقام نہ کبھی رکھا جاتا ہے، نہ بھیجا جاتا ہے۔ ایپ بند ہونے پر اسے استعمال نہیں کیا جاتا۔</li>
+  <li><strong>اطلاعات:</strong> صرف جب آپ انہیں چالو کریں۔ تب آپ کا فون دن میں دو بار ہمارے سرور سے پوچھتا ہے، ایپ بند ہونے پر بھی، اور صرف بے نام شناخت اور پچھلی بار پوچھنے کا وقت بھیجتا ہے۔</li>
+  <li><strong>معلومات کسے ملتی ہیں:</strong>
+    <ul>
+      <li>Cloudflare, Inc.: ہماری طرف سے ہمارا سرور چلاتی ہے (<a href="https://www.cloudflare.com/privacypolicy/">رازداری کی پالیسی</a>)</li>
+      <li>OpenFreeMap (Hyperknot Software Kft.، ہنگری): نقشہ فراہم کرتی ہے۔ اسے نقشے کا دکھایا جانے والا حصہ، آپ کا IP پتہ، اور آپ کے فون اور اس کے ویب جزو کی قسم اور ورژن ملتے ہیں (<a href="https://openfreemap.org/privacy/">رازداری کی پالیسی</a>)</li>
+      <li>Google: اشتہار (AdMob) اور رضامندی کا فارم فراہم کرتی ہے۔ وہ اشتہاری ID اور ایسی دوسری شناختیں، IP پتہ اور اندازاً علاقہ، فون کی معلومات، اور دیکھے یا دبائے گئے اشتہاروں اور ایپ کھلنے کے ریکارڈ جمع کرتی ہے (<a href="https://policies.google.com/technologies/partner-sites">Google یہ معلومات کیسے استعمال کرتی ہے</a>)</li>
+      <li>ترجمہ ایپ: صرف جب آپ “ترجمہ ایپ میں کھولیں” دبائیں، تب خط کا متن آپ کے فون کی ترجمہ ایپ کو دیا جاتا ہے</li>
+    </ul>
+    آپ کے خط، تصویریں یا بوتل رکھنے کی جگہیں ہم Google کو کبھی نہیں دیتے۔ ہم آپ کی معلومات نہیں بیچتے، اور استعمال کا تجزیہ کرنے والے ٹول نہیں لگاتے۔ اس کے علاوہ ہم معلومات صرف تب دیتے ہیں جب قانون مانگے، یا جب کسی بچے کی حفاظت یا کسی کی جان بچانے کے لیے ضروری ہو۔</li>
+  <li><strong>اشتہاروں کے لیے رضامندی:</strong> جہاں ضروری ہے (یورپی اقتصادی علاقہ، برطانیہ، سوئٹزرلینڈ وغیرہ)، وہاں ایک فارم نظر آتا ہے۔ رضامندی دیے بغیر بھی خط بھیجے اور بوتلیں کھولی جا سکتی ہیں، اور “ایپ کے بارے میں” میں اپنا فیصلہ کبھی بھی بدلا جا سکتا ہے۔</li>
+  <li><strong>مقصد اور قانونی بنیاد:</strong> سروس فراہم کرنا (خط، تصویریں، پڑھنے کے ریکارڈ، سیٹنگز)؛ آپ کی رضامندی (مقام، اطلاعات، اشتہار)؛ غلط استعمال روکنے اور سروس کو محفوظ رکھنے کا ہمارا جائز مفاد؛ قانونی ذمہ داریاں۔</li>
+  <li><strong>دوسرے ملک:</strong> معلومات آپ کے ملک سے باہر رکھی اور استعمال کی جا سکتی ہیں، جیسے امریکہ، جرمنی اور فن لینڈ میں۔</li>
+  <li><strong>کب تک رکھی جاتی ہیں:</strong> جب تک آپ انہیں نہ مٹائیں یا سروس بند نہ ہو۔ بوتل مٹانے پر متن، تصویر، شہر اور مقام فوراً مٹ جاتے ہیں؛ باقی ریکارڈ سب سے چھپا دیے جاتے ہیں اور 90 دن بعد مٹا دیے جاتے ہیں۔ اگر کسی خط کی رپورٹ ہوئی ہو اور ہم نے اسے ابھی نہ جانچا ہو، تو آپ کے مٹانے پر بھی ہم اس کا متن اور تصویر 90 دن تک رکھتے ہیں (دوسروں کو وہ فوراً نظر آنا بند ہو جاتا ہے)۔ جو ہم ہٹاتے ہیں، وہ بھی 90 دن بعد مٹا دیا جاتا ہے۔ جگہ کم پڑنے پر، سفر ختم ہونے کے 30 دن بعد ہم تصویریں پہلے مٹا سکتے ہیں۔ مٹائی ہوئی معلومات بحالی کی نقلوں میں 30 دن تک رہ سکتی ہیں۔</li>
+  <li><strong>کیسے مٹائیں:</strong> “مجموعہ” سے اپنی بوتل کھولیں، “⋯” دبائیں، پھر “میرا خط مٹائیں” دبائیں۔ ایپ ہٹانے پر فون میں رکھی معلومات مٹ جاتی ہیں (Android بیک اپ چالو ہو تو آپ کے اپنے Google اکاؤنٹ میں ایک نقل رہ سکتی ہے)۔ ہمارے سرور کی دوسری معلومات مٹوانے کے لیے، اپنے بھیجے ہوئے کسی خط کا متن اور بھیجنے کا دن ہمیں لکھیں۔</li>
+  <li><strong>آپ کے حقوق:</strong> آپ جہاں رہتے ہیں، اس کے مطابق آپ اپنی معلومات دیکھنے، درست کرنے، مٹانے یا ان کا استعمال محدود کرنے کے لیے کہہ سکتے ہیں، ان کے استعمال پر اعتراض کر سکتے ہیں، اور اپنے ملک کے ڈیٹا کے تحفظ کے ادارے سے شکایت کر سکتے ہیں۔ رضامندی کبھی بھی واپس لی جا سکتی ہے، فون کی سیٹنگز میں یا “ایپ کے بارے میں” میں۔</li>
+  <li><strong>بچے:</strong> یہ ایپ صرف 18 سال اور اس سے بڑے لوگوں کے لیے ہے۔ اگر ہمیں پتہ چلے کہ 18 سال سے چھوٹا کوئی اسے استعمال کر رہا ہے، تو ہم اس کے خط ہٹا دیتے ہیں اور اس کا استعمال روک دیتے ہیں۔ دیکھیں: <a href="worldbottle-child-safety.html#ur">بچوں کی حفاظت</a>۔</li>
+  <li><strong>تبدیلیاں:</strong> ہم انہیں اسی صفحے پر لکھتے ہیں اور تاریخ بدلتے ہیں۔</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="bn" lang="bn">
+<h2>গোপনীয়তা নীতি (বাংলায় সংক্ষিপ্ত রূপ)</h2>
+<p>এটি সংক্ষিপ্ত রূপ, এতে সব জরুরি কথা আছে। পুরো লেখাটি <a href="#en">ইংরেজি</a> ও জাপানি ভাষায় আছে। কোথাও পার্থক্য থাকলে জাপানি লেখাটিই কার্যকর হবে।</p>
+<p>কার্যকর হওয়ার ও শেষ পরিবর্তনের তারিখ: 30 ডিসেম্বর 2026।</p>
+<ul>
+  <li><strong>আমরা কারা:</strong> Primary Dice, জাপানে অবস্থিত (“আমরা”)। এই নীতি Android অ্যাপ WORLD BOTTLE (<code>app.primarydice.worldbottle</code>)-এর জন্য। অ্যাপটি শুধু 18 বছর বা তার বেশি বয়সীদের জন্য। যোগাযোগ: <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
+  <li><strong>আমরা যা সংগ্রহ করি না:</strong> কোনো অ্যাকাউন্ট নেই। আমরা আপনার নাম, জন্মতারিখ, ইমেইল ঠিকানা, ফোন নম্বর, সঠিক অবস্থান, পরিচিতির তালিকা বা অর্থ পরিশোধের তথ্য সংগ্রহ করি না।</li>
+  <li><strong>আমাদের সার্ভারে যা থাকে:</strong>
+    <ul>
+      <li>একটি নামহীন পরিচয় নম্বর, যা Android ID থেকে তৈরি হয় এবং এমনভাবে বদলে দেওয়া হয় যে আসল ID আর ফিরে পাওয়া যায় না। এটি কখনো আপনার বিজ্ঞাপন ID-র সঙ্গে যুক্ত করা হয় না</li>
+      <li>আপনার পাঠানো বা যোগ করা চিঠি: লেখা, ভাষা, ছবি, বোতলের রং, তারিখ ও সময়, দেশ বা অঞ্চল, আর যাত্রা</li>
+      <li>শহরে রাখা বোতল: অবস্থান, যা প্রায় 1 কিমি মাপের একটি ঘরে বদলে নেওয়া হয়, আর শহরের নাম</li>
+      <li>আপনার খোলা বোতল: দেশ বা অঞ্চল, তারিখ ও সময়, আপনি কততম পাঠক, বেছে নেওয়া কথা, আর “আরও দূরে” চেপেছেন কি না</li>
+      <li>আপনার সেটিংস ও ব্যবহারের তথ্য (শেষ কোন দিন চিঠি পাঠিয়েছেন বা বোতল খুলেছেন, আপনার ব্যবহার বন্ধ করা হয়েছে কি না, ইত্যাদি)</li>
+      <li>নিরাপত্তার তথ্য: যেসব চিঠি নিয়ম ভাঙতে পারে, বা যা দেখে মনে হয় লেখক কষ্টে আছেন বা তাঁর বয়স 18 বছরের কম, সেগুলোর ওপর চিহ্ন; রিপোর্ট; আপনি যাঁদের চিঠি লুকিয়েছেন; আর আপনাকে হেল্পলাইন দেখানো দরকার কি না</li>
+    </ul></li>
+  <li><strong>অন্যরা যা দেখতে পান:</strong> যিনি বোতল খোলেন, তিনি চিঠিটি পড়তে পারেন ও (আমরা দেখে নেওয়ার পর) ছবি দেখতে পারেন, সঙ্গে লেখকের দেশ বা অঞ্চল, তারিখ ও সময়। প্রত্যেক পাঠকের দেশ বা অঞ্চল, তারিখ ও সময়, বেছে নেওয়া কথা আর যোগ করা চিঠিও দেখা যায়। শহরে রাখা বোতল সারা পৃথিবীর মানচিত্রে দেখা যায়, শহরের নাম আর প্রায় 1 কিমি মাপের ঘরের অবস্থান সহ। যাত্রা শেষ হলে সেগুলো “শহরের স্মৃতি” হয়ে মানচিত্রে থাকে। 50 জনের পড়া বোতল “বোতল জাদুঘর”-এ যায়, সেখানে যে কেউ পড়তে পারেন। আপনার পরিচয় নম্বর বা কে রিপোর্ট করেছেন, তা আমরা কখনো দেখাই না। “আমার দেশ লুকান” চালু থাকলে আমরা আপনার দেশ বা অঞ্চল রাখিও না, দেখাইও না। চিঠিতে বা ছবিতে ব্যক্তিগত তথ্য দেবেন না, আর যে ছবিতে মুখ, ঠিকানা বা যোগাযোগের তথ্য দেখা যায়, তা যোগ করবেন না।</li>
+  <li><strong>নিরাপত্তা যাচাই:</strong> চিঠি পাঠানোর আগে সার্ভার সেটি একটি শব্দতালিকার সঙ্গে মিলিয়ে দেখে (AI ব্যবহার করা হয় না)। প্রতিটি ছবি আমরা নিজেরা দেখি। আমরা চিঠি পড়তে পারি, যেমন রিপোর্ট করা, চিহ্ন দেওয়া বা সাম্প্রতিক চিঠি। রিপোর্ট করা চিঠি ও ছবি আমরা দেখে নেওয়া পর্যন্ত নিজে থেকেই লুকানো থাকতে পারে। মৃত্যুর ইচ্ছার কথা থাকলে চিঠি পাঠানো যায় না; তখন আমরা হেল্পলাইন দেখাই, আর সেখানে আপনার চিঠি বা তথ্য কখনো পাঠাই না। যা নিয়ম ভাঙে তা আমরা সরিয়ে দিই, যিনি পাঠিয়েছেন তাঁর ব্যবহার বন্ধ করতে পারি, আর বেআইনি বিষয় পুলিশ বা অন্য কর্তৃপক্ষকে জানাতে পারি।</li>
+  <li><strong>IP ঠিকানা:</strong> এটি দিয়ে আমরা আপনার দেশ বা অঞ্চল অনুমান করি আর অপব্যবহার ঠেকাই। আমরা শুধু একটি বদলে দেওয়া মান রাখি, যা থেকে আসল ঠিকানা ফিরে পাওয়া যায় না, আর তারিখ (UTC) বদলানোর পর তা মুছে ফেলি।</li>
+  <li><strong>অবস্থান:</strong> শুধু আনুমানিক, আর শুধু আপনার অনুমতি নিয়ে: যখন আপনি “আমার অবস্থান ব্যবহার করুন” বা “শহরে রেখে দিন” চাপেন, আর তার পরে যখন “পৃথিবী” পর্দা খোলেন। আপনার ফোনেই এটি প্রায় 1 কিমি মাপের একটি ঘরে বদলে নেওয়া হয়; আসল অবস্থান কখনো রাখা বা পাঠানো হয় না। অ্যাপ বন্ধ থাকলে এটি ব্যবহার করা হয় না।</li>
+  <li><strong>বিজ্ঞপ্তি:</strong> শুধু আপনি চালু করলে। তখন আপনার ফোন দিনে দুবার আমাদের সার্ভারে খোঁজ নেয়, অ্যাপ বন্ধ থাকলেও, আর শুধু নামহীন পরিচয় নম্বর ও শেষবার খোঁজ নেওয়ার সময় পাঠায়।</li>
+  <li><strong>তথ্য যাদের কাছে যায়:</strong>
+    <ul>
+      <li>Cloudflare, Inc.: আমাদের হয়ে আমাদের সার্ভার চালায় (<a href="https://www.cloudflare.com/privacypolicy/">গোপনীয়তা নীতি</a>)</li>
+      <li>OpenFreeMap (Hyperknot Software Kft., হাঙ্গেরি): মানচিত্র দেয়। মানচিত্রের যে অংশ দেখানো হচ্ছে, আপনার IP ঠিকানা, আর আপনার ফোন ও তার ওয়েব অংশের ধরন ও সংস্করণ তাদের কাছে যায় (<a href="https://openfreemap.org/privacy/">গোপনীয়তা নীতি</a>)</li>
+      <li>Google: বিজ্ঞাপন (AdMob) ও সম্মতির ফর্ম দেয়। তারা বিজ্ঞাপন ID ও এ ধরনের অন্য পরিচয় নম্বর, IP ঠিকানা ও আনুমানিক অঞ্চল, ফোনের তথ্য, আর দেখা বা চাপা বিজ্ঞাপন ও অ্যাপ খোলার তথ্য সংগ্রহ করে (<a href="https://policies.google.com/technologies/partner-sites">Google এই তথ্য কীভাবে ব্যবহার করে</a>)</li>
+      <li>অনুবাদ অ্যাপ: শুধু আপনি “অনুবাদ অ্যাপে খুলুন” চাপলে চিঠির লেখা আপনার ফোনের অনুবাদ অ্যাপে দেওয়া হয়</li>
+    </ul>
+    আপনার চিঠি, ছবি বা বোতল রাখার জায়গা আমরা কখনো Google-কে দিই না। আমরা আপনার তথ্য বিক্রি করি না, আর ব্যবহার বিশ্লেষণের কোনো টুল ব্যবহার করি না। এ ছাড়া আমরা তথ্য দিই শুধু আইন চাইলে, অথবা কোনো শিশুর নিরাপত্তা বা কারও জীবন বাঁচাতে দরকার হলে।</li>
+  <li><strong>বিজ্ঞাপনের জন্য সম্মতি:</strong> যেখানে দরকার (ইউরোপীয় অর্থনৈতিক অঞ্চল, যুক্তরাজ্য, সুইজারল্যান্ড ইত্যাদি), সেখানে একটি ফর্ম দেখা যায়। সম্মতি না দিয়েও চিঠি পাঠানো ও বোতল খোলা যায়, আর “অ্যাপ সম্পর্কে” থেকে যেকোনো সময় সিদ্ধান্ত বদলানো যায়।</li>
+  <li><strong>উদ্দেশ্য ও আইনি ভিত্তি:</strong> সেবা দেওয়া (চিঠি, ছবি, পড়ার তথ্য, সেটিংস); আপনার সম্মতি (অবস্থান, বিজ্ঞপ্তি, বিজ্ঞাপন); অপব্যবহার ঠেকানো ও সেবা নিরাপদ রাখার বিষয়ে আমাদের বৈধ স্বার্থ; আইনি দায়িত্ব।</li>
+  <li><strong>অন্য দেশ:</strong> তথ্য আপনার দেশের বাইরে রাখা ও ব্যবহার করা হতে পারে, যেমন যুক্তরাষ্ট্র, জার্মানি ও ফিনল্যান্ডে।</li>
+  <li><strong>কত দিন রাখা হয়:</strong> যত দিন না আপনি মুছে ফেলেন বা সেবা বন্ধ হয়। বোতল মুছলে লেখা, ছবি, শহর ও অবস্থান সঙ্গে সঙ্গে মুছে যায়; বাকি তথ্য সবার কাছ থেকে লুকানো হয় আর 90 দিন পরে মুছে ফেলা হয়। কোনো চিঠি নিয়ে রিপোর্ট এলে আর আমরা তা তখনও না দেখে থাকলে, আপনি মুছে ফেললেও তার লেখা ও ছবি আমরা 90 দিন রাখি (অন্যরা সঙ্গে সঙ্গে আর দেখতে পান না)। আমরা যা সরিয়ে দিই, তাও 90 দিন পরে মুছে ফেলা হয়। জায়গা কম পড়লে, যাত্রা শেষ হওয়ার 30 দিন পরে আমরা ছবি আগেই মুছে ফেলতে পারি। মুছে ফেলা তথ্য পুনরুদ্ধারের কপিতে 30 দিন পর্যন্ত থাকতে পারে।</li>
+  <li><strong>কীভাবে মুছবেন:</strong> “সংগ্রহ” থেকে আপনার বোতল খুলে “⋯” → “আমার চিঠি মুছুন” চাপুন। অ্যাপ সরিয়ে ফেললে ফোনে থাকা তথ্য মুছে যায় (Android ব্যাকআপ চালু থাকলে আপনার নিজের Google অ্যাকাউন্টে একটি কপি থাকতে পারে)। আমাদের সার্ভারের অন্য তথ্য মুছতে চাইলে, আপনার পাঠানো কোনো চিঠির লেখা আর পাঠানোর দিন আমাদের লিখে জানান।</li>
+  <li><strong>আপনার অধিকার:</strong> আপনি কোথায় থাকেন তার ওপর নির্ভর করে, আপনি নিজের তথ্য দেখতে, ঠিক করতে, মুছতে বা তার ব্যবহার সীমিত করতে বলতে পারেন, ব্যবহারে আপত্তি জানাতে পারেন, আর আপনার দেশের তথ্য সুরক্ষা কর্তৃপক্ষের কাছে অভিযোগ করতে পারেন। সম্মতি যেকোনো সময় ফিরিয়ে নেওয়া যায়, ফোনের সেটিংসে বা “অ্যাপ সম্পর্কে” থেকে।</li>
+  <li><strong>শিশু:</strong> অ্যাপটি শুধু 18 বছর বা তার বেশি বয়সীদের জন্য। 18 বছরের কম বয়সী কেউ এটি ব্যবহার করছেন জানতে পারলে আমরা তাঁর চিঠি সরিয়ে দিই ও তাঁর ব্যবহার বন্ধ করি। দেখুন: <a href="worldbottle-child-safety.html#bn">শিশুর নিরাপত্তা</a>।</li>
+  <li><strong>পরিবর্তন:</strong> আমরা তা এই পাতায় লিখি আর তারিখ বদলাই।</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="ru" lang="ru">
+<h2>Политика конфиденциальности (краткая версия на русском)</h2>
+<p>Это краткая версия, в ней есть всё важное. Полный текст доступен на <a href="#en">английском</a> и японском языках. При расхождениях действует японский текст.</p>
+<p>Дата вступления в силу и последнего обновления: 30 декабря 2026 г.</p>
+<ul>
+  <li><strong>Кто мы:</strong> Primary Dice, находимся в Японии («мы»). Эта политика относится к приложению для Android WORLD BOTTLE (<code>app.primarydice.worldbottle</code>). Оно предназначено только для людей от 18 лет. Контакт: <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
+  <li><strong>Чего мы не собираем:</strong> аккаунтов нет. Мы не собираем ваше имя, дату рождения, адрес электронной почты, номер телефона, точное местоположение, список контактов и платёжные данные.</li>
+  <li><strong>Что хранит наш сервер:</strong>
+    <ul>
+      <li>Безымянный идентификатор: он создаётся из Android ID и необратимо преобразуется. Мы никогда не связываем его с вашим рекламным идентификатором</li>
+      <li>Письма, которые вы отправляете или добавляете: текст, язык, фото, цвет бутылки, дату и время, страну или регион и путь</li>
+      <li>Бутылки, которые вы оставляете в городе: местоположение, округлённое до квадрата со стороной примерно 1 км, и название города</li>
+      <li>Бутылки, которые вы открываете: страну или регион, дату и время, каким по счёту читателем вы стали, выбранные слова и нажали ли вы «Ещё дальше»</li>
+      <li>Ваши настройки и сведения об использовании (в какой день вы в последний раз отправляли письмо или открывали бутылки, не приостановлен ли ваш доступ и т. п.)</li>
+      <li>Сведения для безопасности: пометки на письмах, которые могут нарушать правила или по которым кажется, что автору очень тяжело или ему нет 18 лет; жалобы; люди, чьи письма вы скрыли; нужно ли показать вам службы поддержки</li>
+    </ul></li>
+  <li><strong>Что видят другие:</strong> тот, кто открыл бутылку, может прочитать письмо и увидеть фото (после нашей проверки), а также страну или регион автора, дату и время. Видны и страна или регион, дата и время, слова и письма каждого читателя. Бутылки, оставленные в городе, видны на карте по всему миру: с названием города и округлённым местоположением. После пути они остаются на карте как «Память города». Бутылки, которые прочитали 50 человек, попадают в «Музей бутылок», где их может прочитать любой. Мы никогда не показываем ваш идентификатор и того, кто пожаловался. Если включено «Скрыть мою страну», мы не храним и не показываем вашу страну или регион. Не указывайте в письмах и на фото личные данные и не добавляйте фото, на которых видны лица, адреса или контакты.</li>
+  <li><strong>Проверки безопасности:</strong> перед отправкой сервер сверяет письмо со списком слов (без ИИ). Каждое фото мы проверяем сами. Мы можем читать письма, например те, на которые пожаловались, помеченные или недавние. Письма и фото, на которые пожаловались, могут автоматически скрываться до нашей проверки. Письма о желании умереть отправить нельзя: в этом случае мы показываем службы поддержки и никогда не передаём им ваше письмо или данные. То, что нарушает правила, мы удаляем, можем приостановить доступ отправителя и можем сообщить о незаконном содержании в полицию или другие органы.</li>
+  <li><strong>IP-адрес:</strong> по нему мы определяем примерную страну или регион и ограничиваем злоупотребления. Мы храним только необратимо преобразованное значение и удаляем его после смены даты (UTC).</li>
+  <li><strong>Местоположение:</strong> только приблизительное и только с вашего разрешения: когда вы нажимаете «Определить моё место» или «Оставить в городе», а после этого и при открытии экрана «Земля». Оно округляется на вашем устройстве до квадрата со стороной примерно 1 км; исходное местоположение никогда не сохраняется и не отправляется. Когда приложение закрыто, местоположение не используется.</li>
+  <li><strong>Уведомления:</strong> только если вы их включите. Тогда устройство дважды в день обращается к нашему серверу, даже если приложение закрыто, и отправляет только безымянный идентификатор и время прошлого обращения.</li>
+  <li><strong>Кто получает данные:</strong>
+    <ul>
+      <li>Cloudflare, Inc.: обслуживает наш сервер по нашему поручению (<a href="https://www.cloudflare.com/privacypolicy/">политика конфиденциальности</a>)</li>
+      <li>OpenFreeMap (Hyperknot Software Kft., Венгрия): предоставляет карту. Получает показанный участок карты, ваш IP-адрес, тип и версию устройства и его веб-компонента (<a href="https://openfreemap.org/privacy/">политика конфиденциальности</a>)</li>
+      <li>Google: предоставляет рекламу (AdMob) и форму согласия. Собирает рекламный идентификатор и подобные идентификаторы, IP-адрес и примерный регион, сведения об устройстве, а также о показанной и нажатой рекламе и о запусках приложения (<a href="https://policies.google.com/technologies/partner-sites">как Google использует эти данные</a>)</li>
+      <li>Приложение-переводчик: только если вы нажмёте «Открыть в переводчике», текст письма передаётся приложению-переводчику на вашем устройстве</li>
+    </ul>
+    Мы никогда не передаём Google ваши письма, фото и места, где вы оставили бутылки. Мы не продаём ваши данные и не используем инструменты аналитики. В остальном мы передаём данные, только если этого требует закон или если это нужно для безопасности ребёнка или спасения чьей-то жизни.</li>
+  <li><strong>Согласие на рекламу:</strong> там, где оно необходимо (Европейская экономическая зона, Великобритания, Швейцария и т. п.), показывается форма. Отправлять письма и открывать бутылки можно и без согласия, а изменить решение можно в любой момент в разделе «О приложении».</li>
+  <li><strong>Цели и правовые основания:</strong> работа сервиса (письма, фото, сведения о прочтении, настройки); ваше согласие (местоположение, уведомления, реклама); наш законный интерес в том, чтобы не допускать злоупотреблений и поддерживать безопасность сервиса; требования закона.</li>
+  <li><strong>Другие страны:</strong> данные могут храниться и обрабатываться за пределами вашей страны, например в США, Германии и Финляндии.</li>
+  <li><strong>Сколько хранятся данные:</strong> пока вы их не удалите или пока сервис не закроется. Когда вы удаляете бутылку, текст, фото, город и местоположение стираются сразу; остальные сведения скрываются от всех и стираются через 90 дней. Если на письмо пожаловались и мы его ещё не проверили, мы храним его текст и фото 90 дней, даже если вы его удалили (другие перестают видеть его сразу). То, что удаляем мы, тоже стирается через 90 дней. Если не хватает места, мы можем стереть фото раньше, когда после окончания пути прошло 30 дней. Стёртые данные могут оставаться в копиях для восстановления до 30 дней.</li>
+  <li><strong>Как удалить:</strong> откройте свою бутылку в разделе «Коллекция» и нажмите «⋯» → «Удалить моё письмо». При удалении приложения стирается всё, что хранится на устройстве (если включено резервное копирование Android, копия может остаться в вашем аккаунте Google). Чтобы удалить другие данные с нашего сервера, напишите нам текст одного из отправленных вами писем и день отправки.</li>
+  <li><strong>Ваши права:</strong> в зависимости от того, где вы живёте, вы можете запросить доступ к данным, их исправление, удаление или ограничение обработки, возразить против обработки и подать жалобу в орган по защите данных вашей страны. Отозвать согласие можно в любой момент: в настройках устройства или в разделе «О приложении».</li>
+  <li><strong>Дети:</strong> приложение предназначено только для людей от 18 лет. Если мы узнаём, что им пользуется человек младше 18 лет, мы удаляем его письма и приостанавливаем доступ. См. <a href="worldbottle-child-safety.html#ru">Безопасность детей</a>.</li>
+  <li><strong>Изменения:</strong> мы публикуем их на этой странице и обновляем дату.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="am" lang="am">
+<h2>የግላዊነት መመሪያ (አጭር ቅጂ በአማርኛ)</h2>
+<p>ይህ ሁሉንም አስፈላጊ ነገሮች የያዘ አጭር ቅጂ ነው። ሙሉው ጽሑፍ <a href="#en">በእንግሊዝኛ</a> እና በጃፓንኛ ይገኛል። ልዩነት ካለ የጃፓንኛው ጽሑፍ ተፈጻሚ ይሆናል።</p>
+<p>ተፈጻሚ የሆነበት እና መጨረሻ የተሻሻለበት ቀን፦ ዲሴምበር 30 ቀን 2026 እ.ኤ.አ.</p>
+<ul>
+  <li><strong>እኛ ማን ነን፦</strong> Primary Dice፣ በጃፓን የምንገኝ (“እኛ”)። ይህ መመሪያ WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) የተባለውን የAndroid መተግበሪያ ይመለከታል። መተግበሪያው ዕድሜያቸው 18 እና ከዚያ በላይ ለሆኑ ሰዎች ብቻ ነው። መገኛ፦ <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></li>
+  <li><strong>የማንሰበስበው፦</strong> መለያ የለም። ስምዎን፣ የልደት ቀንዎን፣ የኢሜይል አድራሻዎን፣ ስልክ ቁጥርዎን፣ ትክክለኛ አካባቢዎን፣ የዕውቂያ ዝርዝርዎን ወይም የክፍያ መረጃዎን አንሰበስብም።</li>
+  <li><strong>አገልጋያችን የሚያስቀምጠው፦</strong>
+    <ul>
+      <li>ስም የሌለው መለያ ቁጥር። ከAndroid ID ይሠራል፣ ወደ ቀድሞው መመለስ እንዳይቻልም ይቀየራል። ከማስታወቂያ ID ጋር በፍጹም አይያያዝም</li>
+      <li>የላኳቸው ወይም ያከሏቸው ደብዳቤዎች፦ ጽሑፍ፣ ቋንቋ፣ ፎቶ፣ የጠርሙስ ቀለም፣ ቀን እና ሰዓት፣ አገር ወይም ክልል፣ እና ጉዞው</li>
+      <li>በከተማ ያስቀመጧቸው ጠርሙሶች፦ ወደ 1 ኪ.ሜ ገደማ ካሬ የተጠጋጋ አካባቢ እና የከተማው ስም</li>
+      <li>የከፈቷቸው ጠርሙሶች፦ አገር ወይም ክልል፣ ቀን እና ሰዓት፣ ስንተኛው አንባቢ እንደሆኑ፣ የመረጧቸው ቃላት፣ እና “የበለጠ ሩቅ” የሚለውን መጫንዎ</li>
+      <li>ቅንብሮችዎ እና የአጠቃቀም መዝገብዎ (ለመጨረሻ ጊዜ ደብዳቤ የላኩበት ወይም ጠርሙስ የከፈቱበት ቀን፣ አጠቃቀምዎ ታግዶ እንደሆነ፣ ወዘተ)</li>
+      <li>የደህንነት መዝገቦች፦ ደንብ ሊጥሱ በሚችሉ፣ ወይም ጸሐፊው በጭንቀት ላይ እንዳለ ወይም ዕድሜው ከ18 በታች እንደሆነ በሚያሳዩ ደብዳቤዎች ላይ የሚደረጉ ምልክቶች፤ ሪፖርቶች፤ የደበቋቸው ሰዎች፤ እና የእርዳታ መስመሮችን ልናሳይዎት እንደሚገባ</li>
+    </ul></li>
+  <li><strong>ሌሎች ሰዎች የሚያዩት፦</strong> ጠርሙሱን የሚከፍት ሰው ደብዳቤውን ማንበብ እና (እኛ ካየነው በኋላ) ፎቶውን ማየት ይችላል፤ ከጸሐፊው አገር ወይም ክልል፣ ቀን እና ሰዓት ጋር። የእያንዳንዱ አንባቢ አገር ወይም ክልል፣ ቀን እና ሰዓት፣ ቃላት እና ደብዳቤም ይታየዋል። በከተማ የተቀመጡ ጠርሙሶች ከከተማው ስም እና ከተጠጋጋው አካባቢ ጋር በመላው ዓለም በካርታ ላይ ይታያሉ። ከጉዞው በኋላ “የከተማው ትዝታ” ሆነው በካርታው ላይ ይቀራሉ። 50 ሰዎች ያነበቧቸው ጠርሙሶች ወደ “የጠርሙስ ሙዚየም” ይገባሉ፤ እዚያ ማንም ሊያነባቸው ይችላል። መለያ ቁጥርዎን ወይም ሪፖርት ያደረገውን ሰው በፍጹም አናሳይም። “አገሬን ደብቅ” የሚለው ከበራ፣ አገርዎን ወይም ክልልዎን አናስቀምጥም፣ አናሳይምም። በደብዳቤ ወይም በፎቶ ውስጥ የግል መረጃ አያስገቡ፤ ፊት፣ አድራሻ ወይም የመገኛ መረጃ የሚታይበት ፎቶም አያክሉ።</li>
+  <li><strong>የደህንነት ፍተሻ፦</strong> ደብዳቤ ከመላኩ በፊት አገልጋዩ ከቃላት ዝርዝር ጋር ያነጻጽረዋል (AI አንጠቀምም)። እያንዳንዱን ፎቶ እኛው ራሳችን እናያለን። ደብዳቤዎችን ልናነብ እንችላለን፤ ለምሳሌ ሪፖርት የተደረገባቸውን፣ ምልክት ያለባቸውን ወይም የቅርብ ጊዜዎቹን። ሪፖርት የተደረገባቸው ደብዳቤዎች እና ፎቶዎች እስክናያቸው ድረስ በራስ-ሰር ሊደበቁ ይችላሉ። ስለ መሞት ፍላጎት የሚናገሩ ደብዳቤዎች አይላኩም፤ በዚህ ጊዜ የእርዳታ መስመሮችን እናሳያለን፣ ደብዳቤዎን ወይም መረጃዎን ግን በፍጹም አንልክላቸውም። ደንብ የሚጥሰውን እናስወግዳለን፣ የላኪውን አጠቃቀም ልናግድ እንችላለን፣ ሕገ-ወጥ ይዘትንም ለፖሊስ ወይም ለሌሎች ባለሥልጣናት ልናሳውቅ እንችላለን።</li>
+  <li><strong>የIP አድራሻ፦</strong> አገርዎን ወይም ክልልዎን ለመገመት እና አላግባብ መጠቀምን ለመከላከል እንጠቀምበታለን። የምናስቀምጠው ወደ ቀድሞው ሊመለስ የማይችል የተቀየረ እሴት ብቻ ነው፣ ቀኑ (UTC) ከተቀየረ በኋላም ይሰረዛል።</li>
+  <li><strong>አካባቢ፦</strong> ግምታዊ ብቻ፣ በእርስዎ ፈቃድም ብቻ፦ “አካባቢዬን ተጠቀም” ወይም “በከተማው አስቀምጥ” ሲጫኑ፣ ከዚያም በኋላ “ምድር” የሚለውን ገጽ ሲከፍቱ። በስልክዎ ላይ ወደ 1 ኪ.ሜ ገደማ ካሬ ይጠጋጋል፤ ትክክለኛው አካባቢ በፍጹም አይቀመጥም፣ አይላክምም። መተግበሪያው ሲዘጋ አካባቢ አንጠቀምም።</li>
+  <li><strong>ማሳወቂያዎች፦</strong> ካበሯቸው ብቻ። በዚያን ጊዜ ስልክዎ በቀን ሁለት ጊዜ አገልጋያችንን ይጠይቃል፣ መተግበሪያው ተዘግቶም ቢሆን፤ የሚልከውም ስም የሌለውን መለያ ቁጥር እና ባለፈው የጠየቀበትን ሰዓት ብቻ ነው።</li>
+  <li><strong>መረጃ የሚደርሳቸው፦</strong>
+    <ul>
+      <li>Cloudflare, Inc.፦ በእኛ ስም አገልጋያችንን ያስኬዳል (<a href="https://www.cloudflare.com/privacypolicy/">የግላዊነት መመሪያ</a>)</li>
+      <li>OpenFreeMap (Hyperknot Software Kft.፣ ሃንጋሪ)፦ ካርታውን ያቀርባል። የሚታየው የካርታ ክፍል፣ የIP አድራሻዎ፣ እና የስልክዎ እና የድር ክፍሉ ዓይነት እና ስሪት ይደርሱታል (<a href="https://openfreemap.org/privacy/">የግላዊነት መመሪያ</a>)</li>
+      <li>Google፦ ማስታወቂያዎችን (AdMob) እና የፈቃድ ቅጹን ያቀርባል። የማስታወቂያ ID እና ተመሳሳይ መለያዎችን፣ የIP አድራሻ እና ግምታዊ ክልልን፣ የስልክ መረጃን፣ እና የታዩ ወይም የተጫኑ ማስታወቂያዎችን እና የመተግበሪያ መክፈቻዎችን መዝገብ ይሰበስባል (<a href="https://policies.google.com/technologies/partner-sites">Google ይህን መረጃ እንዴት እንደሚጠቀም</a>)</li>
+      <li>የትርጉም መተግበሪያ፦ “በትርጉም መተግበሪያ ክፈት” ሲጫኑ ብቻ፣ የደብዳቤው ጽሑፍ በስልክዎ ላይ ላለ የትርጉም መተግበሪያ ይሰጣል</li>
+    </ul>
+    ደብዳቤዎችዎን፣ ፎቶዎችዎን ወይም ጠርሙስ ያስቀመጡባቸውን ቦታዎች ለGoogle በፍጹም አንሰጥም። መረጃዎን አንሸጥም፣ የአጠቃቀም መተንተኛ መሣሪያዎችንም አንጠቀምም። ከዚህ ውጭ መረጃ የምንሰጠው ሕግ ሲጠይቅ፣ ወይም የሕፃን ደህንነትን ወይም የሰው ሕይወትን ለመጠበቅ ሲያስፈልግ ብቻ ነው።</li>
+  <li><strong>ለማስታወቂያ ፈቃድ፦</strong> በሚያስፈልግባቸው ቦታዎች (የአውሮፓ ኢኮኖሚያዊ አካባቢ፣ ዩናይትድ ኪንግደም፣ ስዊዘርላንድ፣ ወዘተ) ቅጽ ይታያል። ፈቃድ ሳይሰጡም ደብዳቤ መላክ እና ጠርሙስ መክፈት ይችላሉ፤ ምርጫዎንም በማንኛውም ጊዜ “ስለ መተግበሪያው” ውስጥ መቀየር ይችላሉ።</li>
+  <li><strong>ዓላማ እና ሕጋዊ መሠረት፦</strong> አገልግሎቱን መስጠት (ደብዳቤዎች፣ ፎቶዎች፣ የንባብ መዝገብ፣ ቅንብሮች)፤ የእርስዎ ፈቃድ (አካባቢ፣ ማሳወቂያዎች፣ ማስታወቂያ)፤ አላግባብ መጠቀምን ለመከላከል እና አገልግሎቱን ደህንነቱ የተጠበቀ ለማድረግ ያለን ሕጋዊ ጥቅም፤ ሕጋዊ ግዴታዎች።</li>
+  <li><strong>ሌሎች አገሮች፦</strong> መረጃው ከአገርዎ ውጭ ሊቀመጥ እና ሊሠራበት ይችላል፤ ለምሳሌ በአሜሪካ፣ በጀርመን እና በፊንላንድ።</li>
+  <li><strong>ለምን ያህል ጊዜ እንደሚቀመጥ፦</strong> እርስዎ እስኪሰርዙት ወይም አገልግሎቱ እስኪያበቃ ድረስ። ጠርሙስ ሲሰርዙ ጽሑፉ፣ ፎቶው፣ ከተማው እና አካባቢው ወዲያውኑ ይሰረዛሉ፤ ሌሎቹ መዝገቦች ከሁሉም ይደበቃሉ እና ከ90 ቀናት በኋላ ይሰረዛሉ። በአንድ ደብዳቤ ላይ ሪፖርት ከተደረገ እና ገና ካላየነው፣ እርስዎ ቢሰርዙትም ጽሑፉን እና ፎቶውን ለ90 ቀናት እናስቀምጣለን (ሌሎች ሰዎች ግን ወዲያውኑ ማየት ያቆማሉ)። እኛ የምናስወግደውም ከ90 ቀናት በኋላ ይሰረዛል። ቦታ ካነሰ፣ ጉዞው ካበቃ ከ30 ቀናት በኋላ ፎቶዎችን ቀደም ብለን ልንሰርዝ እንችላለን። የተሰረዘ መረጃ በመልሶ ማግኛ ቅጂዎች ውስጥ እስከ 30 ቀናት ሊቆይ ይችላል።</li>
+  <li><strong>እንዴት እንደሚሰርዙ፦</strong> ጠርሙስዎን ከ“ስብስብ” ይክፈቱ፣ ከዚያ “⋯” → “ደብዳቤዬን ሰርዝ” ይጫኑ። መተግበሪያውን ሲያራግፉ በስልክዎ ላይ ያለው መረጃ ይሰረዛል (የAndroid ምትኬ ከበራ፣ በራስዎ የGoogle መለያ ውስጥ ቅጂ ሊቀር ይችላል)። በአገልጋያችን ላይ ላለ ሌላ መረጃ፣ ከላኳቸው ደብዳቤዎች የአንዱን ጽሑፍ እና የላኩበትን ቀን ይጻፉልን።</li>
+  <li><strong>መብቶችዎ፦</strong> በሚኖሩበት ቦታ መሠረት፣ መረጃዎን ለማየት፣ ለማረም፣ ለማሰረዝ ወይም አጠቃቀሙን ለመገደብ መጠየቅ፣ አጠቃቀሙን መቃወም፣ እና ለአገርዎ የመረጃ ጥበቃ ባለሥልጣን ቅሬታ ማቅረብ ይችላሉ። ፈቃድዎን በማንኛውም ጊዜ በስልክ ቅንብሮች ወይም “ስለ መተግበሪያው” ውስጥ መሰረዝ ይችላሉ።</li>
+  <li><strong>ልጆች፦</strong> መተግበሪያው ዕድሜያቸው 18 እና ከዚያ በላይ ለሆኑ ሰዎች ብቻ ነው። ዕድሜው ከ18 በታች የሆነ ሰው እንደሚጠቀምበት ካወቅን፣ ደብዳቤዎቹን እናስወግዳለን፣ አጠቃቀሙንም እናግዳለን። ይመልከቱ፦ <a href="worldbottle-child-safety.html#am">የልጆች ደህንነት</a>።</li>
+  <li><strong>ለውጦች፦</strong> በዚህ ገጽ ላይ እንጽፋቸዋለን፣ ቀኑንም እናድሳለን።</li>
 </ul>
 </div>
 
