@@ -47,6 +47,14 @@
     hr { border-top-color: #334155; }
   }
 </style>
+<style>
+  /* 言葉ごとの書体。漢字は、国によって字の形がちがう */
+  :lang(zh-Hant) { font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+  :lang(zh-Hans) { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+  :lang(ko) { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; word-break: keep-all; }
+  div:is(:lang(en), :lang(es), :lang(fr), :lang(de), :lang(pt), :lang(it)) { font-family: system-ui, "Segoe UI", Roboto, sans-serif; }
+  .en { overflow-wrap: break-word; }
+</style>
 </head>
 <body>
 
@@ -54,7 +62,7 @@
 <p class="meta">対象アプリ: WORLD BOTTLE(Android アプリ / パッケージ名 <code>app.primarydice.worldbottle</code>)</p>
 <p class="meta">提供者(デベロッパー): Primary Dice</p>
 <p class="meta">制定日: 2026年12月30日 / 最終更新日: 2026年12月30日</p>
-<p class="meta"><a href="#en">English version: Child Safety Standards</a></p>
+<p class="meta">Other languages: <a href="#en" lang="en">English</a> · <a href="#zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="#zh-Hans" lang="zh-Hans">简体中文</a> · <a href="#ko" lang="ko">한국어</a> · <a href="#es" lang="es">Español</a> · <a href="#fr" lang="fr">Français</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#pt" lang="pt-BR">Português</a> · <a href="#it" lang="it">Italiano</a></p>
 
 <p>WORLD BOTTLE(以下「本アプリ」)は、ボトルに入れた手紙を、世界のだれかが開けて読むアプリです。<strong>18歳以上の方だけ</strong>が利用できます。提供者の Primary Dice(以下「当方」)は、<strong>子どもの性的虐待と性的搾取を、どんな形でも許しません。</strong>このページは、本アプリの決まりと、見つけたときの対応を定めたものです。</p>
 
@@ -216,6 +224,142 @@
 <h3>7. Changes and contact</h3>
 <p>We review these standards when the app or the law changes, and update the date above. See also our <a href="worldbottle.html#en">Privacy Policy</a>.</p>
 <p><strong>Child safety contact:</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a></p>
+</div>
+
+<hr>
+
+<div class="en" id="zh-Hant" lang="zh-Hant">
+<h2>兒童安全標準（繁體中文精簡版）</h2>
+<p>這是精簡版，寫出了所有重要的內容。完整內容請看<a href="#en">英文版</a>或日文版。內容有出入時，以日文版為準。</p>
+<p>制定日、最後更新日：2026 年 12 月 30 日</p>
+<ul>
+  <li><strong>對象：</strong>Primary Dice（日本，以下稱「我們」）的 Android App「WORLD BOTTLE」（<code>app.primarydice.worldbottle</code>）。只供 18 歲以上的人使用。這裡的「兒童」，是指所有未滿 18 歲的人。</li>
+  <li><strong>禁止的內容：</strong><strong>我們不容許任何形式的兒童性虐待和性剝削（CSAE）。</strong>信、照片、附上的信，都不可以有兒童性虐待內容（CSAM），也不可以把兒童當成性的對象、為了性的目的接近兒童、用性影像威脅兒童，或寫出會讓兒童陷入危險的資料（姓名、學校、聯絡方式、所在地等）。虛構或開玩笑也一樣。</li>
+  <li><strong>保護兒童的設計：</strong>每張照片都由我們親自確認，確認之前其他人看不到。拍到人臉或兒童的照片不會公開。沒有一對一的訊息，也不能選擇收信的人。聯絡方式、見面的約定、關於兒童的性字句，會在寄出前自動擋下。放在城市的漂流瓶，位置會改成約 1 公里見方，前 6 小時其他人看不到。</li>
+  <li><strong>檢舉的方法：</strong>在信上按「⋯」→「檢舉」，選擇最上面的<strong>「兒童安全」</strong>。我們不會告訴寫信的人是誰檢舉的。也可以寫信到 <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>（可以的話，請用英文或日文），不使用 App 的人也可以。<strong>請不要附上兒童的性影像。</strong></li>
+  <li><strong>我們的處理：</strong>以「兒童安全」檢舉的信，<strong>即使只有一個人檢舉，也會自動隱藏，直到我們確認為止。</strong>我們會優先、盡快確認。發現 CSAE 或 CSAM 時，會立刻刪除，停止寫信的人使用，並依法律向警察或相關機關通報（日本是警察和 Internet Hotline Center Japan，美國是 NCMEC）。我們遵守適用的兒童安全法律，並依法律保存調查需要的紀錄。</li>
+  <li><strong>兒童有立即的危險時：</strong>請先聯絡當地的警察。各國的檢舉窗口，可以在 <a href="https://www.inhope.org/EN">INHOPE</a> 找到。</li>
+  <li><strong>兒童安全的聯絡窗口：</strong>Primary Dice，<a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>。也請看<a href="worldbottle.html#zh-Hant">隱私權政策</a>。</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="zh-Hans" lang="zh-Hans">
+<h2>儿童安全标准（简体中文精简版）</h2>
+<p>这是精简版，写出了所有重要的内容。完整内容请看<a href="#en">英文版</a>或日文版。内容有出入时，以日文版为准。</p>
+<p>制定日、最后更新日：2026 年 12 月 30 日</p>
+<ul>
+  <li><strong>对象：</strong>Primary Dice（日本，以下称“我们”）的 Android 应用“WORLD BOTTLE”（<code>app.primarydice.worldbottle</code>）。只供 18 岁以上的人使用。这里的“儿童”，是指所有未满 18 岁的人。</li>
+  <li><strong>禁止的内容：</strong><strong>我们不容许任何形式的儿童性虐待和性剥削（CSAE）。</strong>信、照片、附上的信，都不可以有儿童性虐待内容（CSAM），也不可以把儿童当成性的对象、为了性的目的接近儿童、用性影像威胁儿童，或写出会让儿童陷入危险的信息（姓名、学校、联系方式、所在地等）。虚构或开玩笑也一样。</li>
+  <li><strong>保护儿童的设计：</strong>每张照片都由我们亲自确认，确认之前其他人看不到。拍到人脸或儿童的照片不会公开。没有一对一的消息，也不能选择收信的人。联系方式、见面的约定、关于儿童的性字句，会在寄出前自动拦下。放在城市的漂流瓶，位置会改成约 1 公里见方，前 6 小时其他人看不到。</li>
+  <li><strong>举报的方法：</strong>在信上按“⋯”→“举报”，选择最上面的<strong>“儿童安全”</strong>。我们不会告诉写信的人是谁举报的。也可以写邮件到 <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>（可以的话，请用英文或日文），不使用应用的人也可以。<strong>请不要附上儿童的性影像。</strong></li>
+  <li><strong>我们的处理：</strong>以“儿童安全”举报的信，<strong>即使只有一个人举报，也会自动隐藏，直到我们确认为止。</strong>我们会优先、尽快确认。发现 CSAE 或 CSAM 时，会立刻删除，停止写信的人使用，并依照法律向警察或相关机关通报（日本是警察和 Internet Hotline Center Japan，美国是 NCMEC）。我们遵守适用的儿童安全法律，并依照法律保存调查需要的记录。</li>
+  <li><strong>儿童有立即的危险时：</strong>请先联系当地的警察。各国的举报窗口，可以在 <a href="https://www.inhope.org/EN">INHOPE</a> 找到。</li>
+  <li><strong>儿童安全的联系窗口：</strong>Primary Dice，<a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>。也请看<a href="worldbottle.html#zh-Hans">隐私政策</a>。</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="ko" lang="ko">
+<h2>아동 안전 기준 (한국어 요약본)</h2>
+<p>중요한 내용을 모두 담은 짧은 버전입니다. 전체 내용은 <a href="#en">영어판</a>과 일본어판에 있습니다. 내용이 서로 다를 때는 일본어판을 따릅니다.</p>
+<p>시행일 및 최종 수정일: 2026년 12월 30일</p>
+<ul>
+  <li><strong>대상:</strong> Primary Dice(일본, 이하 ‘저희’)의 Android 앱 ‘WORLD BOTTLE’(<code>app.primarydice.worldbottle</code>)입니다. 만 18세 이상만 사용할 수 있습니다. 여기서 ‘아동’은 만 18세 미만인 모든 사람을 뜻합니다.</li>
+  <li><strong>금지하는 것:</strong> <strong>저희는 어떤 형태의 아동 성 학대와 성 착취(CSAE)도 용납하지 않습니다.</strong> 편지, 사진, 넣은 편지 어디에도 아동 성 학대 콘텐츠(CSAM)를 넣을 수 없습니다. 아동을 성적인 대상으로 다루는 것, 성적인 목적으로 아동에게 접근하는 것, 성적인 이미지로 아동을 협박하는 것, 아동을 위험하게 할 수 있는 정보(이름, 학교, 연락처, 있는 곳 등)를 알리는 것도 금지합니다. 지어낸 이야기나 농담도 마찬가지입니다.</li>
+  <li><strong>아동을 지키는 구조:</strong> 사진은 저희가 한 장씩 직접 확인하며, 확인하기 전에는 다른 사람에게 보이지 않습니다. 사람의 얼굴이나 아동이 나온 사진은 공개하지 않습니다. 일대일 메시지가 없고, 받을 사람을 고를 수도 없습니다. 연락처, 만나자는 약속, 아동에 관한 성적인 말은 보내기 전에 자동으로 막습니다. 도시에 둔 유리병의 위치는 가로세로 약 1km로 뭉뚱그리며, 처음 6시간 동안은 다른 사람에게 보이지 않습니다.</li>
+  <li><strong>신고 방법:</strong> 편지에서 ‘⋯’ → ‘신고하기’를 누르고 맨 위의 <strong>‘아동 안전’</strong>을 고르세요. 누가 신고했는지는 쓴 사람에게 알리지 않습니다. <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>으로 메일을 보내셔도 됩니다(가능하면 영어나 일본어로 써 주세요). 앱을 쓰지 않는 분도 보내실 수 있습니다. <strong>아동의 성적인 사진이나 영상은 첨부하지 마세요.</strong></li>
+  <li><strong>저희의 대응:</strong> ‘아동 안전’으로 신고된 편지는 <strong>한 사람만 신고해도 저희가 확인할 때까지 자동으로 숨겨집니다.</strong> 저희는 이 신고를 가장 먼저, 되도록 빨리 확인합니다. CSAE나 CSAM을 발견하면 바로 지우고, 쓴 사람의 이용을 정지하며, 법에 따라 경찰이나 관계 기관에 신고합니다(일본은 경찰과 Internet Hotline Center Japan, 미국은 NCMEC). 저희는 적용되는 아동 안전 관련 법을 지키며, 수사에 필요한 기록을 법에 따라 보관합니다.</li>
+  <li><strong>아동에게 위험이 닥쳤을 때:</strong> 먼저 그 지역의 경찰에 연락하세요. 나라별 신고 창구는 <a href="https://www.inhope.org/EN">INHOPE</a>에서 찾을 수 있습니다.</li>
+  <li><strong>아동 안전 담당 연락처:</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>. <a href="worldbottle.html#ko">개인정보처리방침</a>도 참고하세요.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="es" lang="es">
+<h2>Normas de seguridad infantil (versión breve en español)</h2>
+<p>Esta es una versión breve con todo lo importante. El texto completo está en <a href="#en">inglés</a> y en japonés. Si hay diferencias, prevalece el texto en japonés.</p>
+<p>Entrada en vigor y última actualización: 30 de diciembre de 2026.</p>
+<ul>
+  <li><strong>A qué se aplican:</strong> a la app para Android WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) de Primary Dice, con sede en Japón («nosotros»). Es solo para personas de 18 años o más. Aquí «menor» significa cualquier persona de menos de 18 años.</li>
+  <li><strong>Qué está prohibido:</strong> <strong>no toleramos ninguna forma de abuso o explotación sexual infantil (CSAE).</strong> Ninguna carta ni foto, tampoco las cartas añadidas, puede contener material de abuso sexual infantil (CSAM), tratar a un menor como objeto sexual, servir para acercarse a un menor con fines sexuales, amenazarlo con imágenes sexuales ni dar datos que lo pongan en peligro (nombre, escuela, contacto, dónde está). Tampoco como ficción o broma.</li>
+  <li><strong>Cómo protege la app a los menores:</strong> revisamos nosotros mismos cada foto y nadie más la ve antes. No publicamos fotos en las que se vean caras ni menores. No hay mensajes privados ni se puede elegir quién recibe una carta. Los datos de contacto, los planes para verse y las palabras sexuales sobre menores se bloquean automáticamente antes del envío. La ubicación de una botella dejada en una ciudad se redondea a un cuadrado de aproximadamente 1 km de lado, y durante las primeras 6 horas nadie más la ve.</li>
+  <li><strong>Cómo denunciar:</strong> en la carta, toca «⋯» → «Denunciar» y elige <strong>«Seguridad infantil»</strong>, la primera de la lista. Nunca decimos a quien escribió la carta quién la denunció. También puedes escribir a <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a> (si puedes, en inglés o japonés), aunque no uses la app. <strong>No adjuntes imágenes ni videos sexuales de menores.</strong></li>
+  <li><strong>Qué hacemos:</strong> una carta denunciada por «Seguridad infantil» <strong>se oculta automáticamente hasta que la revisemos, aunque la denuncie una sola persona.</strong> Revisamos estas denuncias primero y lo antes posible. Si encontramos CSAE o CSAM, lo eliminamos de inmediato, suspendemos a quien lo escribió y lo comunicamos a la policía u otras autoridades según la ley (en Japón, a la policía y al Internet Hotline Center Japan; en Estados Unidos, al NCMEC). Cumplimos las leyes de seguridad infantil que se nos aplican y conservamos, según la ley, los registros necesarios para una investigación.</li>
+  <li><strong>Si un menor está en peligro inmediato:</strong> llama primero a la policía de tu país. En <a href="https://www.inhope.org/EN">INHOPE</a> puedes encontrar la línea de denuncia de cada país.</li>
+  <li><strong>Contacto para la seguridad infantil:</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>. Consulta también la <a href="worldbottle.html#es">Política de privacidad</a>.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="fr" lang="fr">
+<h2>Règles de sécurité des enfants (version courte en français)</h2>
+<p>Cette version courte contient tout ce qui est important. Le texte complet est en <a href="#en">anglais</a> et en japonais. En cas de différence, le texte japonais fait foi.</p>
+<p>Entrée en vigueur et dernière mise à jour : 30 décembre 2026.</p>
+<ul>
+  <li><strong>Appli concernée :</strong> l’appli Android WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) de Primary Dice, établi au Japon (« nous »). Elle est réservée aux personnes de 18 ans et plus. Ici, « enfant » désigne toute personne de moins de 18 ans.</li>
+  <li><strong>Ce qui est interdit :</strong> <strong>nous ne tolérons aucune forme d’abus ou d’exploitation sexuels d’enfants (CSAE).</strong> Aucune lettre ni photo, y compris les lettres jointes, ne peut contenir de contenu d’abus sexuel d’enfants (CSAM), traiter un enfant comme un objet sexuel, servir à approcher un enfant dans un but sexuel, le menacer avec des images sexuelles, ni donner des informations qui le mettent en danger (nom, école, coordonnées, lieu où il se trouve). Cela vaut aussi pour la fiction et les plaisanteries.</li>
+  <li><strong>Comment l’appli protège les enfants :</strong> nous vérifions nous-mêmes chaque photo, et personne d’autre ne la voit avant. Nous ne publions pas les photos montrant des visages ou des enfants. Il n’y a pas de messages privés et on ne peut pas choisir qui reçoit une lettre. Les coordonnées, les projets de rencontre et les mots sexuels concernant des enfants sont bloqués automatiquement avant l’envoi. La position d’une bouteille laissée en ville est arrondie à un carré d’environ 1 km de côté, et personne d’autre ne la voit pendant les 6 premières heures.</li>
+  <li><strong>Comment signaler :</strong> sur la lettre, touchez « ⋯ » → « Signaler », puis choisissez <strong>« Sécurité des enfants »</strong>, en haut de la liste. Nous ne disons jamais à la personne qui a écrit la lettre qui l’a signalée. Vous pouvez aussi écrire à <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a> (si possible en anglais ou en japonais), même sans utiliser l’appli. <strong>Ne joignez pas d’images ni de vidéos sexuelles d’enfants.</strong></li>
+  <li><strong>Ce que nous faisons :</strong> une lettre signalée pour « Sécurité des enfants » <strong>est masquée automatiquement jusqu’à ce que nous l’ayons examinée, même si une seule personne la signale.</strong> Nous examinons ces signalements en premier et le plus vite possible. Si nous trouvons du CSAE ou du CSAM, nous le supprimons immédiatement, suspendons la personne qui l’a écrit et le signalons à la police ou aux autorités compétentes, conformément à la loi (au Japon, la police et l’Internet Hotline Center Japan ; aux États-Unis, le NCMEC). Nous respectons les lois sur la sécurité des enfants qui s’appliquent à nous et conservons, conformément à la loi, les données nécessaires à une enquête.</li>
+  <li><strong>Si un enfant est en danger immédiat :</strong> contactez d’abord la police de votre pays. Vous trouverez le service de signalement de chaque pays sur <a href="https://www.inhope.org/EN">INHOPE</a>.</li>
+  <li><strong>Contact pour la sécurité des enfants :</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>. Voir aussi <a href="worldbottle.html#fr">Confidentialité</a>.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="de" lang="de">
+<h2>Regeln zur Sicherheit von Kindern (Kurzfassung auf Deutsch)</h2>
+<p>Diese Kurzfassung enthält alles Wichtige. Den vollständigen Text gibt es auf <a href="#en">Englisch</a> und Japanisch. Bei Abweichungen gilt der japanische Text.</p>
+<p>Gültig ab und zuletzt aktualisiert: 30. Dezember 2026.</p>
+<ul>
+  <li><strong>Wofür sie gelten:</strong> für die Android-App WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) von Primary Dice mit Sitz in Japan („wir“). Sie ist nur für Menschen ab 18 Jahren. „Kind“ meint hier jede Person unter 18 Jahren.</li>
+  <li><strong>Was verboten ist:</strong> <strong>Wir dulden keine Form von sexuellem Missbrauch oder sexueller Ausbeutung von Kindern (CSAE).</strong> Kein Brief und kein Foto, auch kein beigelegter Brief, darf Darstellungen sexuellen Kindesmissbrauchs (CSAM) enthalten, ein Kind als Sexualobjekt behandeln, dazu dienen, sich einem Kind mit sexueller Absicht zu nähern, es mit sexuellen Bildern bedrohen oder Angaben enthalten, die es in Gefahr bringen (Name, Schule, Kontaktdaten, Aufenthaltsort). Das gilt auch für Erfundenes und Scherze.</li>
+  <li><strong>Wie die App Kinder schützt:</strong> Jedes Foto prüfen wir selbst, vorher sieht es niemand sonst. Fotos, auf denen Gesichter oder Kinder zu sehen sind, veröffentlichen wir nicht. Es gibt keine privaten Nachrichten, und niemand kann auswählen, wer einen Brief bekommt. Kontaktdaten, Verabredungen und sexuelle Wörter über Kinder werden vor dem Versand automatisch gestoppt. Der Standort einer Flasche in einem Ort wird auf ein Quadrat von etwa 1 km Seitenlänge gerundet und ist in den ersten 6 Stunden für andere nicht zu sehen.</li>
+  <li><strong>So meldest du etwas:</strong> Tippe beim Brief auf „⋯“ → „Melden“ und wähle ganz oben <strong>„Sicherheit von Kindern“</strong>. Wir sagen nie, wer etwas gemeldet hat. Du kannst auch an <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a> schreiben (wenn möglich auf Englisch oder Japanisch), auch ohne die App zu nutzen. <strong>Füge keine sexuellen Bilder oder Videos von Kindern bei.</strong></li>
+  <li><strong>Was wir tun:</strong> Ein Brief, der wegen „Sicherheit von Kindern“ gemeldet wird, <strong>wird automatisch ausgeblendet, bis wir ihn geprüft haben, auch wenn ihn nur eine Person meldet.</strong> Diese Meldungen prüfen wir zuerst und so schnell wie möglich. Finden wir CSAE oder CSAM, löschen wir es sofort, sperren die Person, die es geschrieben hat, und melden es nach den gesetzlichen Vorgaben der Polizei oder anderen Behörden (in Japan der Polizei und dem Internet Hotline Center Japan, in den USA dem NCMEC). Wir halten die für uns geltenden Gesetze zum Schutz von Kindern ein und bewahren nach den gesetzlichen Vorgaben die Daten auf, die für Ermittlungen nötig sind.</li>
+  <li><strong>Wenn ein Kind in unmittelbarer Gefahr ist:</strong> Wende dich zuerst an die Polizei in deinem Land. Meldestellen für jedes Land findest du bei <a href="https://www.inhope.org/EN">INHOPE</a>.</li>
+  <li><strong>Kontakt zur Sicherheit von Kindern:</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>. Siehe auch <a href="worldbottle.html#de">Datenschutz</a>.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="pt" lang="pt-BR">
+<h2>Normas de segurança infantil (versão curta em português)</h2>
+<p>Esta é uma versão curta com tudo o que é importante. O texto completo está em <a href="#en">inglês</a> e em japonês. Se houver diferença, vale o texto em japonês.</p>
+<p>Entrada em vigor e última atualização: 30 de dezembro de 2026.</p>
+<ul>
+  <li><strong>A que se aplicam:</strong> ao app Android WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) da Primary Dice, com sede no Japão (“nós”). Ele é só para pessoas com 18 anos ou mais. Aqui, “criança” significa qualquer pessoa com menos de 18 anos.</li>
+  <li><strong>O que é proibido:</strong> <strong>não toleramos nenhuma forma de abuso ou exploração sexual infantil (CSAE).</strong> Nenhuma carta ou foto, nem as cartas incluídas, pode conter material de abuso sexual infantil (CSAM), tratar uma criança como objeto sexual, servir para se aproximar de uma criança com intenção sexual, ameaçá-la com imagens sexuais ou dar informações que a coloquem em perigo (nome, escola, contato, onde está). Isso vale também para ficção e brincadeiras.</li>
+  <li><strong>Como o app protege as crianças:</strong> nós mesmos conferimos cada foto, e ninguém mais a vê antes disso. Não publicamos fotos que mostrem rostos ou crianças. Não há mensagens privadas, e não dá para escolher quem recebe uma carta. Contatos, planos de encontro e palavras sexuais sobre crianças são bloqueados automaticamente antes do envio. A localização de uma garrafa deixada em uma cidade é arredondada para um quadrado de cerca de 1 km de lado, e nas primeiras 6 horas ninguém mais a vê.</li>
+  <li><strong>Como denunciar:</strong> na carta, toque em “⋯” → “Denunciar” e escolha <strong>“Segurança infantil”</strong>, a primeira da lista. Nunca contamos a quem escreveu a carta quem fez a denúncia. Você também pode escrever para <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a> (se puder, em inglês ou japonês), mesmo sem usar o app. <strong>Não anexe imagens ou vídeos sexuais de crianças.</strong></li>
+  <li><strong>O que fazemos:</strong> uma carta denunciada por “Segurança infantil” <strong>é ocultada automaticamente até que a analisemos, mesmo que só uma pessoa a denuncie.</strong> Analisamos essas denúncias primeiro e o mais rápido possível. Se encontrarmos CSAE ou CSAM, removemos na hora, suspendemos quem escreveu e comunicamos à polícia ou a outras autoridades, conforme a lei (no Japão, à polícia e ao Internet Hotline Center Japan; nos Estados Unidos, ao NCMEC). Cumprimos as leis de segurança infantil que se aplicam a nós e guardamos, conforme a lei, os registros necessários para uma investigação.</li>
+  <li><strong>Se uma criança estiver em perigo imediato:</strong> fale primeiro com a polícia do seu país. Você encontra o canal de denúncia de cada país na <a href="https://www.inhope.org/EN">INHOPE</a>.</li>
+  <li><strong>Contato para segurança infantil:</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>. Veja também a <a href="worldbottle.html#pt">Política de Privacidade</a>.</li>
+</ul>
+</div>
+
+<hr>
+
+<div class="en" id="it" lang="it">
+<h2>Regole per la sicurezza dei minori (versione breve in italiano)</h2>
+<p>Questa è una versione breve con tutto ciò che è importante. Il testo completo è in <a href="#en">inglese</a> e in giapponese. In caso di differenze vale il testo giapponese.</p>
+<p>In vigore dal e ultimo aggiornamento: 30 dicembre 2026.</p>
+<ul>
+  <li><strong>A che cosa si applicano:</strong> all’app Android WORLD BOTTLE (<code>app.primarydice.worldbottle</code>) di Primary Dice, con sede in Giappone («noi»). È riservata a chi ha almeno 18 anni. Qui «minore» indica chiunque abbia meno di 18 anni.</li>
+  <li><strong>Che cosa è vietato:</strong> <strong>non tolleriamo alcuna forma di abuso o sfruttamento sessuale dei minori (CSAE).</strong> Nessuna lettera o foto, comprese le lettere aggiunte, può contenere materiale pedopornografico (CSAM), trattare un minore come oggetto sessuale, servire ad avvicinare un minore a scopo sessuale, minacciarlo con immagini sessuali o dare informazioni che lo mettano in pericolo (nome, scuola, contatti, luogo in cui si trova). Vale anche per le storie inventate e gli scherzi.</li>
+  <li><strong>Come l’app protegge i minori:</strong> controlliamo noi stessi ogni foto e prima di allora nessun altro la vede. Non pubblichiamo foto in cui si vedono volti o minori. Non ci sono messaggi privati e non si può scegliere chi riceve una lettera. I contatti, gli appuntamenti e le parole sessuali sui minori vengono bloccati automaticamente prima dell’invio. La posizione di una bottiglia lasciata in una città viene arrotondata a un quadrato di circa 1 km di lato e per le prime 6 ore nessun altro la vede.</li>
+  <li><strong>Come segnalare:</strong> nella lettera tocca «⋯» → «Segnala» e scegli <strong>«Sicurezza dei minori»</strong>, la prima dell’elenco. Non diciamo mai a chi ha scritto la lettera chi l’ha segnalata. Puoi anche scrivere a <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a> (se puoi, in inglese o in giapponese), anche se non usi l’app. <strong>Non allegare immagini o video sessuali di minori.</strong></li>
+  <li><strong>Che cosa facciamo:</strong> una lettera segnalata per «Sicurezza dei minori» <strong>viene nascosta automaticamente finché non l’abbiamo esaminata, anche se la segnala una sola persona.</strong> Esaminiamo queste segnalazioni per prime e il più presto possibile. Se troviamo CSAE o CSAM, lo rimuoviamo subito, sospendiamo chi l’ha scritto e lo segnaliamo alla polizia o ad altre autorità secondo la legge (in Giappone alla polizia e all’Internet Hotline Center Japan, negli Stati Uniti al NCMEC). Rispettiamo le leggi sulla sicurezza dei minori che si applicano a noi e conserviamo, secondo la legge, i dati necessari per un’indagine.</li>
+  <li><strong>Se un minore è in pericolo immediato:</strong> contatta prima di tutto la polizia del tuo paese. Su <a href="https://www.inhope.org/EN">INHOPE</a> trovi il servizio di segnalazione di ogni paese.</li>
+  <li><strong>Contatto per la sicurezza dei minori:</strong> Primary Dice, <a href="mailto:primarydice@gmail.com">primarydice@gmail.com</a>. Vedi anche <a href="worldbottle.html#it">Privacy</a>.</li>
+</ul>
 </div>
 
 </body>
